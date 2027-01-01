@@ -540,7 +540,7 @@ const PRODUTOS = [
   {
     id: "chaveiro-jesus",
     nome: "Miniatura Jesus Decorativa 3D (Hipper / Lembrancinha)",
-    categorias: ["fe"],
+    categorias: ["fe", "personalizados-3d"],
     resumo: "Miniatura delicada de Jesus em impressão 3D multicolorida para decorar celulares, monitores ou presentear com fé e carinho.",
     descricao: "Uma lembrança especial cheia de significado e delicadeza! Produzida em impressão 3D com acabamento colorido nos detalhes, esta miniatura de Jesus pode ser usada para enfeitar a capinha do celular, a borda do monitor/notebook, o painel do carro ou compor kits e lembrancinhas religiosas. Acompanha embalagem individual e cartão personalizado conforme a ocasião (batizado, catequese, eventos da igreja ou presentes afetivos).",
     itens: "Miniatura de Jesus",
