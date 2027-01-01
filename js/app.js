@@ -2,13 +2,7 @@
 
 const WHATSAPP = "5588999366032";
 
-const CATEGORIAS = [
-  { id: "todos", nome: "Todos" },
-  { id: "canecas", nome: "Canecas & Xícaras" },
-  { id: "kits", nome: "Kits Presenteáveis" },
-  { id: "datas", nome: "Datas & Ocasiões" },
-  { id: "papelaria", nome: "Papelaria & Personalizados" }
-];
+const FILTROS = [{ id: "todos", nome: "Todos" }, ...CATEGORIAS];
 
 const CHAVE_SACOLA = "essenza-sacola";
 const el = (id) => document.getElementById(id);
@@ -52,8 +46,19 @@ function mudarQuantidade(item, diferenca) {
   atualizarSacola();
 }
 
-const subtotal = (item) => produtoPorId.get(item.id).preco * item.quantidade;
-const valorTotal = () => sacola.reduce((soma, item) => soma + subtotal(item), 0);
+// Produtos com preco null são "sob consulta" e ficam fora da soma.
+const temPreco = (item) => produtoPorId.get(item.id).preco !== null;
+
+function textoSubtotal(item) {
+  return temPreco(item) ? real(produtoPorId.get(item.id).preco * item.quantidade) : "A consultar";
+}
+
+function textoTotal() {
+  const comPreco = sacola.filter(temPreco);
+  if (sacola.length > 0 && comPreco.length === 0) return "A consultar";
+  const soma = comPreco.reduce((s, item) => s + produtoPorId.get(item.id).preco * item.quantidade, 0);
+  return real(soma) + (comPreco.length < sacola.length ? " + itens a consultar" : "");
+}
 
 function montarMensagem() {
   const pagamento = document.querySelector('input[name="pagamento"]:checked').value;
@@ -63,11 +68,11 @@ function montarMensagem() {
     linhas.push(`*${n + 1}. ${produtoPorId.get(item.id).nome}*`);
     linhas.push(`Quantidade: ${item.quantidade}`);
     if (item.personalizacao) linhas.push(`Personalização: ${item.personalizacao}`);
-    linhas.push(`Subtotal: ${real(subtotal(item))}`, "");
+    linhas.push(`Subtotal: ${textoSubtotal(item)}`, "");
   });
 
   linhas.push(`*Forma de pagamento:* ${pagamento}`);
-  linhas.push(`*Valor estimado:* ${real(valorTotal())}`);
+  linhas.push(`*Valor estimado:* ${textoTotal()}`);
   return linhas.join("\n");
 }
 
@@ -80,26 +85,45 @@ function criar(tag, classe, texto) {
   return no;
 }
 
+function criarDetalhes(produto) {
+  const detalhes = criar("details", "detalhes");
+  const link = criar("a", "", "Ver no Instagram");
+  link.href = produto.instagram;
+  link.target = "_blank";
+  link.rel = "noopener";
+  link.setAttribute("aria-label", `Ver ${produto.nome} no Instagram`);
+  detalhes.append(
+    criar("summary", "", "Ver detalhes"),
+    criar("p", "", produto.descricao),
+    criar("p", "", `Na foto: ${produto.itens}.`),
+    criar("p", "", `Combina com: ${produto.ocasioes.join(", ")}.`),
+    link
+  );
+  return detalhes;
+}
+
 function criarCard(produto) {
   const card = criar("article", "card");
 
   const foto = criar("img", "card-foto");
   foto.alt = produto.nome;
   foto.loading = "lazy";
-  foto.width = 400;
-  foto.height = 300;
+  foto.width = 600;
+  foto.height = 600;
   foto.addEventListener("error", () => { foto.src = "img/sem-foto.svg"; }, { once: true });
   foto.src = produto.imagem;
 
   const form = criar("form", "card-corpo");
-  const preco = criar("p", "card-preco", "A partir de ");
-  preco.append(criar("strong", "", real(produto.preco)));
+  const preco = criar("p", "card-preco");
+  if (produto.preco === null) preco.append(criar("strong", "", "Preço sob consulta"));
+  else preco.append("A partir de ", criar("strong", "", real(produto.preco)));
 
   const rotulo = criar("label", "campo", "Personalização (opcional)");
+  rotulo.append(criar("span", "campo-dica", produto.personalizacao));
   const campo = criar("input");
   campo.type = "text";
   campo.maxLength = 120;
-  campo.placeholder = "Nome, frase ou cor";
+  campo.placeholder = "Escreva aqui";
   campo.autocomplete = "off";
   rotulo.append(campo);
 
@@ -122,9 +146,10 @@ function criarCard(produto) {
 
   form.append(
     criar("h3", "", produto.nome),
-    criar("p", "card-descricao", produto.descricao),
+    criar("p", "card-descricao", produto.resumo),
+    criarDetalhes(produto),
     preco,
-    rotulo,
+    produto.campo ? rotulo : criar("p", "card-pronto", produto.personalizacao),
     botao
   );
   card.append(foto, form);
@@ -136,7 +161,7 @@ const cards = PRODUTOS.map((produto) => ({ produto, no: criarCard(produto) }));
 
 function filtrar(categoria) {
   cards.forEach(({ produto, no }) => {
-    no.hidden = categoria.id !== "todos" && produto.categoria !== categoria.id;
+    no.hidden = categoria.id !== "todos" && !produto.categorias.includes(categoria.id);
   });
   el("titulo-categoria").textContent = categoria.nome;
   el("filtros").querySelectorAll("button").forEach((b) => {
@@ -145,7 +170,7 @@ function filtrar(categoria) {
 }
 
 function criarFiltros() {
-  CATEGORIAS.forEach((categoria) => {
+  FILTROS.forEach((categoria) => {
     const botao = criar("button", "filtro", categoria.nome);
     botao.type = "button";
     botao.dataset.categoria = categoria.id;
@@ -185,14 +210,14 @@ function criarItemSacola(item) {
   mais.addEventListener("click", () => mudar(1, 1));
   quantidade.append(menos, criar("span", "", item.quantidade), mais);
 
-  linha.append(dados, quantidade, criar("p", "item-valor", real(subtotal(item))));
+  linha.append(dados, quantidade, criar("p", "item-valor", textoSubtotal(item)));
   return linha;
 }
 
 function atualizarSacola() {
   salvarSacola();
   const itens = sacola.reduce((soma, item) => soma + item.quantidade, 0);
-  const total = real(valorTotal());
+  const total = textoTotal();
 
   el("barra-itens").textContent =
     itens === 0 ? "Sacola vazia" : itens === 1 ? "1 item, valor estimado" : `${itens} itens, valor estimado`;
@@ -212,7 +237,7 @@ function atualizarLink() {
 
 criarFiltros();
 el("grade").append(...cards.map(({ no }) => no));
-filtrar(CATEGORIAS[0]);
+filtrar(FILTROS[0]);
 atualizarSacola();
 
 el("abrir-sacola").addEventListener("click", () => el("sacola").showModal());

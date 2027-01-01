@@ -76,12 +76,21 @@ main { max-width: var(--largura); margin: 0 auto; padding: 24px 16px 40px; }
 main > h2 { font-size: 1.875rem; margin-bottom: 16px; }
 .grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 256px), 1fr)); gap: 20px; }
 .card { display: flex; flex-direction: column; background: var(--cartao); border: 1px solid var(--areia); border-radius: 14px; overflow: hidden; }
-.card-foto { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: var(--areia); }
+.card-foto { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; background: var(--areia); }
 .card-corpo { flex: 1; display: flex; flex-direction: column; padding: 16px; }
 .card h3 { font-size: 1.5rem; }
-.card-descricao { margin: 6px 0 12px; font-size: .9375rem; color: var(--texto-suave); }
+.card-descricao { margin: 6px 0 4px; font-size: .9375rem; color: var(--texto-suave); }
 .card-preco { margin-top: auto; font-size: .875rem; color: var(--texto-suave); }
 .card-preco strong { font-size: 1.1875rem; color: var(--marrom); white-space: nowrap; }
+.detalhes { margin-bottom: 8px; font-size: .875rem; color: var(--texto-suave); }
+.detalhes summary { display: flex; align-items: center; min-height: 44px; font-weight: 600; color: var(--marrom); cursor: pointer; }
+.detalhes summary::-webkit-details-marker { display: none; }
+.detalhes summary::after { content: "+"; margin-left: 8px; font-size: 1.125rem; }
+.detalhes[open] summary::after { content: "−"; }
+.detalhes p { margin-bottom: 8px; }
+.detalhes a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; color: var(--marrom); }
+.card-pronto { margin: 12px 0; font-size: .875rem; color: var(--texto-suave); }
+.campo-dica { display: block; font-weight: 400; color: var(--texto-suave); }
 .campo { display: block; margin: 12px 0; font-size: .8125rem; font-weight: 600; }
 .campo input {
   display: block;
@@ -165,8 +174,8 @@ main > h2 { font-size: 1.875rem; margin-bottom: 16px; }
 .pagamento legend { float: left; width: 100%; margin-bottom: 8px; font-weight: 600; }
 .pagamento label { clear: both; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin-right: 24px; }
 .pagamento input { width: 20px; height: 20px; accent-color: var(--oliva); }
-.total { display: flex; justify-content: space-between; align-items: baseline; padding: 14px 0; border-top: 1px solid var(--areia); }
-.total strong { font-size: 1.375rem; }
+.total { display: flex; gap: 12px; justify-content: space-between; align-items: baseline; padding: 14px 0; border-top: 1px solid var(--areia); }
+.total strong { text-align: right; font-size: 1.375rem; }
 .aviso { margin-top: 8px; text-align: center; font-size: .8125rem; color: var(--texto-suave); }
 
 .so-leitor { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }

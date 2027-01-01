@@ -6,8 +6,9 @@ Site estático em HTML, CSS e JavaScript puro, sem dependências nem etapa de bu
 
 ## Funcionalidades
 
-- Filtro por categoria: Canecas & Xícaras, Kits Presenteáveis, Datas & Ocasiões, Papelaria & Personalizados
-- Campo de personalização (nome, frase ou cor) em cada produto
+- 38 produtos com foto, detalhes e link para o post no Instagram
+- Filtro por categoria: Saúde, Professores, Padrinhos, Amor, Para ela, Família e avós, Fé, Hora do café, Páscoa
+- Campo de personalização nos produtos que aceitam
 - Barra fixa com quantidade de itens e valor estimado
 - Sacola com ajuste de quantidade e escolha entre Pix e Cartão, mantida no navegador entre visitas
 - Pedido enviado pelo WhatsApp com itens, personalizações, pagamento e valor estimado
@@ -19,22 +20,19 @@ Abra o `index.html` no navegador. Não precisa instalar nada.
 
 ## Como editar os produtos
 
-Edite a lista `PRODUTOS` em [`js/produtos.js`](js/produtos.js):
+Edite a lista `PRODUTOS` em [`js/produtos.js`](js/produtos.js). Cada campo está explicado no topo do arquivo. Para colocar um preço, troque `null` pelo valor, com ponto nos centavos:
 
 ```js
-{
-  id: "xicara-coracao",            // único, sem espaços nem acentos
-  nome: "Xícara Coração com Pires",
-  categoria: "canecas",            // canecas, kits, datas ou papelaria
-  descricao: "Xícara de porcelana com pires em formato de coração.",
-  preco: 45.00,                    // ponto nos centavos, sem "R$"
-  imagem: "img/xicara-coracao.jpg"
-}
+preco: null,    // mostra "Preço sob consulta"
+preco: 49.90,   // mostra "A partir de R$ 49,90"
 ```
 
-> Os preços e as ilustrações atuais são exemplos. Troque pelos valores e fotos reais antes de divulgar o site.
+Produtos sem preço ficam fora da soma e aparecem como "A consultar" na sacola e no pedido.
 
-- **Fotos:** coloque os arquivos em `img/`, de preferência na proporção 4:3 e com menos de 200 KB. Maiúsculas e minúsculas no nome do arquivo fazem diferença no GitHub Pages.
+O `produtos.json` é o levantamento original de onde o catálogo foi importado. O site não lê esse arquivo: mudanças nele não aparecem na página.
+
+- **Fotos:** coloque os arquivos em `img/`, de preferência quadradas e com menos de 200 KB. Maiúsculas e minúsculas no nome do arquivo fazem diferença no GitHub Pages.
+- **Baixar fotos do Instagram:** `bash baixar-imagens.sh lista-imagens.txt img`. A lista tem uma foto por linha, no formato `nome.jpg<TAB>link`, e os links expiram.
 - **Logo:** coloque a imagem em `img/` e troque o caminho `img/logo.svg` no `index.html`.
 - **WhatsApp:** mude a constante `WHATSAPP` em `js/app.js` e o link do rodapé no `index.html`.
 
@@ -45,7 +43,9 @@ index.html        página
 css/style.css     cores, fontes e layout
 js/produtos.js    lista de produtos (o arquivo que você edita)
 js/app.js         filtros, sacola e mensagem do WhatsApp
-img/              logo e imagens dos produtos
+img/              logo e fotos dos produtos
+produtos.json     levantamento original dos produtos
+baixar-imagens.sh baixa fotos do Instagram a partir de uma lista
 ```
 
 ## Publicar no GitHub Pages

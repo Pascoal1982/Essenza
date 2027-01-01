@@ -1,0 +1,1019 @@
+{
+  "loja": {
+    "nome": "Essenza Presentes",
+    "cidade": "Russas",
+    "estado": "CE",
+    "tipo": "Loja on-line",
+    "whatsapp": "5588999366032",
+    "instagram": "https://www.instagram.com/essenza_presentes_/",
+    "pagamento": [
+      "Cartão",
+      "Pix",
+      "À vista"
+    ]
+  },
+  "categorias": [
+    {
+      "id": "saude",
+      "nome": "Saúde"
+    },
+    {
+      "id": "professores",
+      "nome": "Professores"
+    },
+    {
+      "id": "padrinhos",
+      "nome": "Padrinhos"
+    },
+    {
+      "id": "amor",
+      "nome": "Amor"
+    },
+    {
+      "id": "mulheres",
+      "nome": "Para ela"
+    },
+    {
+      "id": "familia",
+      "nome": "Família e avós"
+    },
+    {
+      "id": "fe",
+      "nome": "Fé"
+    },
+    {
+      "id": "cafe",
+      "nome": "Hora do café"
+    },
+    {
+      "id": "pascoa",
+      "nome": "Páscoa"
+    }
+  ],
+  "produtos": [
+    {
+      "ordem": 1,
+      "id": "caneca-saude-floral",
+      "titulo": "Caneca alça de coração",
+      "resumo": "Interior e alça rosa, estetoscópio florido e nome.",
+      "descricao": "Um mimo para quem cuida de gente todos os dias. O estetoscópio forma um coração, ganha flores cor-de-rosa e termina com o nome da profissional.",
+      "categorias": [
+        "saude",
+        "mulheres"
+      ],
+      "imagem": "img/caneca-saude-floral.jpg",
+      "conjunto_da_foto": "Caneca branca com interior e alça rosa em formato de coração",
+      "aceita_nome_ou_frase": true,
+      "personalizacao": "Nome e título (Dra., Enf.)",
+      "ocasioes": [
+        "Formatura",
+        "Dia do médico ou da enfermagem",
+        "Aniversário"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/DhoIOdys-Qd/",
+      "data_post": "2026-12-31"
+    },
+    {
+      "ordem": 2,
+      "id": "kit-convite-madrinha",
+      "titulo": "Kit convite para madrinha",
+      "resumo": "Caneca, pote de biscoitos e sacola com convite.",
+      "descricao": "Para fazer o convite de um jeito que ela não vai esquecer. A sacola traz a mensagem e guarda uma caneca com o nome da criança e um pote de biscoitos.",
+      "categorias": [
+        "padrinhos",
+        "familia"
+      ],
+      "imagem": "img/kit-convite-madrinha.jpg",
+      "conjunto_da_foto": "Caneca, pote de biscoitos com tampa rosa e sacola com convite",
+      "aceita_nome_ou_frase": true,
+      "personalizacao": "Nome da criança e texto do convite",
+      "ocasioes": [
+        "Convite de batismo",
+        "Madrinha de consagração"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/DcHqxbnNR42/",
+      "data_post": "2026-08-16"
+    },
+    {
+      "ordem": 3,
+      "id": "box-love",
+      "titulo": "Box Love com colar",
+      "resumo": "Caixa com rosas que acompanha o colar. Rosa, vermelha ou preta.",
+      "descricao": "Por fora, um coração dourado com a palavra Love. Ao abrir as portas, aparecem três rosas e o colar.",
+      "categorias": [
+        "amor",
+        "mulheres"
+      ],
+      "imagem": "img/box-love.jpg",
+      "conjunto_da_foto": "Caixa com portas, três rosas decorativas e colar com pingente",
+      "aceita_nome_ou_frase": false,
+      "personalizacao": "Cor da caixa: rosa, vermelha ou preta",
+      "ocasioes": [
+        "Dia dos Namorados",
+        "Aniversário de namoro",
+        "Pedido especial"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/DZKpa6euX8R/",
+      "data_post": "2026-06-04"
+    },
+    {
+      "ordem": 4,
+      "id": "caneca-chaveiro-rosas",
+      "titulo": "Caneca e chaveiro rosas",
+      "resumo": "Conjunto floral com o mesmo nome nas duas peças.",
+      "descricao": "Rosas em tom antigo, borboletas e uma escrita delicada ao fundo. O chaveiro repete a arte da caneca para ela levar o presente na bolsa.",
+      "categorias": [
+        "mulheres"
+      ],
+      "imagem": "img/caneca-chaveiro-rosas.jpg",
+      "conjunto_da_foto": "Caneca branca e chaveiro redondo com a mesma arte",
+      "aceita_nome_ou_frase": true,
+      "personalizacao": "Nome nas duas peças",
+      "ocasioes": [
+        "Aniversário",
+        "Dia das Mães",
+        "Amiga querida"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/Db9Mwk7jjMN/",
+      "data_post": "2026-08-12"
+    },
+    {
+      "ordem": 5,
+      "id": "caneca-vidro",
+      "titulo": "Caneca de vidro",
+      "resumo": "Alça de coração, tampa de madeira e nome com corações.",
+      "descricao": "Transparente, leve e cheia de coraçõezinhos. A tampa de madeira completa o visual e ajuda a proteger a bebida.",
+      "categorias": [
+        "mulheres",
+        "cafe"
+      ],
+      "imagem": "img/caneca-vidro.jpg",
+      "conjunto_da_foto": "Caneca de vidro com alça de coração e tampa de madeira; a base aparece na foto",
+      "aceita_nome_ou_frase": true,
+      "personalizacao": "Nome",
+      "ocasioes": [
+        "Aniversário",
+        "Chá da tarde",
+        "Presente para a casa"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/DcUrE_RsNiK/",
+      "data_post": "2026-08-21"
+    },
+    {
+      "ordem": 6,
+      "id": "caneca-professora",
+      "titulo": "Caneca para professores",
+      "resumo": "Inicial, nome e flores, com frase sobre ensinar.",
+      "descricao": "De um lado, a inicial e o nome. Do outro, a frase Ensinar faz florescer o mundo, entre flores e borboletas.",
+      "categorias": [
+        "professores"
+      ],
+      "imagem": "img/caneca-professora.jpg",
+      "conjunto_da_foto": "Caneca branca com arte dos dois lados; a foto mostra frente e verso",
+      "aceita_nome_ou_frase": true,
+      "personalizacao": "Inicial, nome e profissão",
+      "ocasioes": [
+        "Dia dos Professores",
+        "Fim do ano letivo",
+        "Formatura"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/Dcw8xHejPNv/",
+      "data_post": "2026-09-01"
+    },
+    {
+      "ordem": 7,
+      "id": "urso-rosas",
+      "titulo": "Urso com coração de rosas",
+      "resumo": "Pelúcia, box de coração com colar e caixa com laço.",
+      "descricao": "Um ursinho branco abraça um coração de rosas vermelhas com colar de borboleta no centro. Já vem montado para impressionar na entrega.",
+      "categorias": [
+        "amor"
+      ],
+      "imagem": "img/urso-rosas.jpg",
+      "conjunto_da_foto": "Urso de pelúcia, box de coração com rosas, colar e caixa com laço",
+      "aceita_nome_ou_frase": false,
+      "personalizacao": "Modelo do colar, conforme disponibilidade",
+      "ocasioes": [
+        "Dia dos Namorados",
+        "Aniversário de casamento",
+        "Declaração"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/DZGZjrlsWi0/",
+      "data_post": "2026-06-02"
+    },
+    {
+      "ordem": 8,
+      "id": "porta-canetas-jaleco",
+      "titulo": "Porta-canetas jaleco",
+      "resumo": "Jaleco com estetoscópio e base com nome em relevo.",
+      "descricao": "Um jaleco em miniatura, com estetoscópio e bolsos, que organiza as canetas do consultório. O nome fica em relevo na base.",
+      "categorias": [
+        "saude"
+      ],
+      "imagem": "img/porta-canetas-jaleco.jpg",
+      "conjunto_da_foto": "Porta-canetas em formato de jaleco com base",
+      "aceita_nome_ou_frase": true,
+      "personalizacao": "Nome em relevo; consulte as cores",
+      "ocasioes": [
+        "Consultório novo",
+        "Formatura",
+        "Dia do médico"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/DhoHYxmMhYh/",
+      "data_post": "2026-12-31"
+    },
+    {
+      "ordem": 9,
+      "id": "kit-padrinhos",
+      "titulo": "Kit padrinho e dinda",
+      "resumo": "Canecas ilustradas com o nome da criança e biscoitos.",
+      "descricao": "Passarinhos, ursinhos e folhas ilustram as canecas do casal de padrinhos. Os biscoitos deixam o momento ainda mais doce.",
+      "categorias": [
+        "padrinhos",
+        "familia"
+      ],
+      "imagem": "img/kit-padrinhos.jpg",
+      "conjunto_da_foto": "Duas canecas e dois potes de biscoitos com tampa amarela; o coração de madeira aparece na foto",
+      "aceita_nome_ou_frase": true,
+      "personalizacao": "Nome da criança e dos padrinhos",
+      "ocasioes": [
+        "Convite de batismo",
+        "Agradecimento aos padrinhos"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/DcHqofANdCT/",
+      "data_post": "2026-08-16"
+    },
+    {
+      "ordem": 10,
+      "id": "moldura-giratoria",
+      "titulo": "Moldura giratória",
+      "resumo": "Moldura de madeira com a sua foto e pingente de coração.",
+      "descricao": "A foto de vocês fica suspensa numa moldura de madeira que gira. A arte de colagem dá jeito de álbum de recordações.",
+      "categorias": [
+        "amor",
+        "familia"
+      ],
+      "imagem": "img/moldura-giratoria.jpg",
+      "conjunto_da_foto": "Moldura de madeira, painel com foto e pingente de coração",
+      "aceita_nome_ou_frase": true,
+      "personalizacao": "Foto, nomes e frase",
+      "ocasioes": [
+        "Dia dos Namorados",
+        "Casamento",
+        "Aniversário"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/DZU0uVZOrz9/",
+      "data_post": "2026-06-08"
+    },
+    {
+      "ordem": 11,
+      "id": "caneca-termica-lilas",
+      "titulo": "Caneca lilás com tampa e colher",
+      "resumo": "Versículo 1 João 4:16 com flores e borboleta.",
+      "descricao": "Flores suaves e uma borboleta emolduram o versículo Deus é amor. Tampa, base e colher em lilás formam o conjunto.",
+      "categorias": [
+        "fe",
+        "mulheres"
+      ],
+      "imagem": "img/caneca-termica-lilas.jpg",
+      "conjunto_da_foto": "Caneca com tampa, base e colher lilás",
+      "aceita_nome_ou_frase": true,
+      "personalizacao": "Versículo, frase ou nome",
+      "ocasioes": [
+        "Dia das Mães",
+        "Batismo",
+        "Amiga de fé"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/DZ3PTWosy7C/",
+      "data_post": "2026-06-21"
+    },
+    {
+      "ordem": 12,
+      "id": "canecas-avos",
+      "titulo": "Canecas dia dos avós",
+      "resumo": "Coleção Vovô e Vovó, com as datas da família.",
+      "descricao": "Conta uma história bonita: o ano em que viraram pais e o ano em que viraram avós. Flores azuis e amarelas completam a arte.",
+      "categorias": [
+        "familia"
+      ],
+      "imagem": "img/canecas-avos.jpg",
+      "conjunto_da_foto": "Caneca branca com arte dos dois lados, nos modelos Vovô e Vovó",
+      "aceita_nome_ou_frase": true,
+      "personalizacao": "Datas da família e nomes",
+      "ocasioes": [
+        "Dia dos Avós",
+        "Chegada de um neto",
+        "Aniversário"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/DaJ02yyDCpV/",
+      "data_post": "2026-06-28"
+    },
+    {
+      "ordem": 13,
+      "id": "box-coracao",
+      "titulo": "Box de acrílico coração",
+      "resumo": "Rosas vermelhas em volta do colar.",
+      "descricao": "Uma caixa transparente em formato de coração, contornada por rosas vermelhas. No centro, o colar sobre fundo preto.",
+      "categorias": [
+        "amor",
+        "mulheres"
+      ],
+      "imagem": "img/box-coracao.jpg",
+      "conjunto_da_foto": "Box de acrílico, rosas decorativas e colar",
+      "aceita_nome_ou_frase": false,
+      "personalizacao": "Modelo do colar, conforme disponibilidade",
+      "ocasioes": [
+        "Dia dos Namorados",
+        "Aniversário",
+        "Pedido de casamento"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/DZKpOQVOvPq/",
+      "data_post": "2026-06-04"
+    },
+    {
+      "ordem": 14,
+      "id": "caneca-chaveiro-inicial",
+      "titulo": "Caneca e chaveiro inicial",
+      "resumo": "Letra grande, nome e florzinhas do campo.",
+      "descricao": "A inicial rosa aparece grande, com o nome escrito à mão por cima. Lavanda e flores do campo se espalham pela peça.",
+      "categorias": [
+        "mulheres"
+      ],
+      "imagem": "img/caneca-chaveiro-inicial.jpg",
+      "conjunto_da_foto": "Caneca branca e chaveiro redondo com a mesma arte",
+      "aceita_nome_ou_frase": true,
+      "personalizacao": "Inicial e nome",
+      "ocasioes": [
+        "Aniversário",
+        "Lembrança para amiga",
+        "Dia da Mulher"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/Db9Mi2ZDkpI/",
+      "data_post": "2026-08-12"
+    },
+    {
+      "ordem": 15,
+      "id": "xicara-coracao-vermelho",
+      "titulo": "Xícara coração vermelho",
+      "resumo": "Alça em formato de coração, com pires.",
+      "descricao": "Formato irregular, com jeito de feito à mão, e um coração vermelho no lugar da alça. Bonita até vazia na prateleira.",
+      "categorias": [
+        "cafe",
+        "amor"
+      ],
+      "imagem": "img/xicara-coracao-vermelho.jpg",
+      "conjunto_da_foto": "Xícara e pires decorados com corações",
+      "aceita_nome_ou_frase": false,
+      "personalizacao": "Modelo pronto",
+      "ocasioes": [
+        "Quem ama café",
+        "Casa nova",
+        "Dia dos Namorados"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/DWwAd_RDhOb/",
+      "data_post": "2026-04-05"
+    },
+    {
+      "ordem": 16,
+      "id": "kit-dinda",
+      "titulo": "Kit dinda",
+      "resumo": "Caneca rosa, pote de biscoitos e coração com mensagem.",
+      "descricao": "Feito para a dinda se sentir única. O nome do afilhado vai na caneca e a mensagem de carinho, no coração.",
+      "categorias": [
+        "padrinhos",
+        "familia"
+      ],
+      "imagem": "img/kit-dinda.jpg",
+      "conjunto_da_foto": "Caneca rosa com alça de coração, pote de biscoitos e coração com mensagem",
+      "aceita_nome_ou_frase": true,
+      "personalizacao": "Nome da criança e mensagem",
+      "ocasioes": [
+        "Convite de batismo",
+        "Dia das Mães",
+        "Aniversário da dinda"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/DcHqb28h3NU/",
+      "data_post": "2026-08-16"
+    },
+    {
+      "ordem": 17,
+      "id": "azulejo-foto",
+      "titulo": "Azulejo com foto",
+      "resumo": "Sua foto em família numa arte com colagem e flores.",
+      "descricao": "A foto da família vira peça de decoração, recortada sobre uma colagem de flores, folhas e papéis antigos.",
+      "categorias": [
+        "familia",
+        "amor"
+      ],
+      "imagem": "img/azulejo-foto.jpg",
+      "conjunto_da_foto": "Azulejo com foto e arte",
+      "aceita_nome_ou_frase": true,
+      "personalizacao": "Foto e frase",
+      "ocasioes": [
+        "Dia das Mães",
+        "Dia dos Pais",
+        "Casa nova"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/DZ8VZtyn68V/",
+      "data_post": "2026-06-23"
+    },
+    {
+      "ordem": 18,
+      "id": "cesta-urso-chocolates",
+      "titulo": "Cesta urso e chocolates",
+      "resumo": "Pelúcia, chocolates e balão Eu te amo.",
+      "descricao": "Urso, chocolates e balão de coração numa caixa com laço vermelho. Um presente completo para surpreender.",
+      "categorias": [
+        "amor"
+      ],
+      "imagem": "img/cesta-urso-chocolates.jpg",
+      "conjunto_da_foto": "Urso de pelúcia, chocolates, balão Eu te amo e caixa com laço; a vela aparece na foto",
+      "aceita_nome_ou_frase": false,
+      "personalizacao": "Consulte as opções de chocolate",
+      "ocasioes": [
+        "Dia dos Namorados",
+        "Aniversário",
+        "Pedido de desculpas"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/DZKo_e2O97h/",
+      "data_post": "2026-06-04"
+    },
+    {
+      "ordem": 19,
+      "id": "torre-canecas",
+      "titulo": "Torre de canecas",
+      "resumo": "Quatro canecas empilháveis com frases de café.",
+      "descricao": "Quatro canecas que se encaixam e quatro frases para começar bem o dia: gratidão, amor, bom dia e felicidade.",
+      "categorias": [
+        "cafe"
+      ],
+      "imagem": "img/torre-canecas.jpg",
+      "conjunto_da_foto": "Quatro canecas empilháveis; o suporte de metal aparece na foto",
+      "aceita_nome_ou_frase": false,
+      "personalizacao": "Modelo pronto; consulte outras frases",
+      "ocasioes": [
+        "Casa nova",
+        "Chá de panela",
+        "Cantinho do café"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/DWAKM0FAdmc/",
+      "data_post": "2026-03-17"
+    },
+    {
+      "ordem": 20,
+      "id": "caneca-rubis",
+      "titulo": "Caneca Mais preciosa que rubis",
+      "resumo": "Provérbios 31:10, com tampa e colher rosa.",
+      "descricao": "Inspirada em Provérbios 31:10, com rosa, borboleta e letra delicada. Tampa e colher acompanham o tom rosa.",
+      "categorias": [
+        "fe",
+        "mulheres"
+      ],
+      "imagem": "img/caneca-rubis.jpg",
+      "conjunto_da_foto": "Caneca com tampa, base e colher rosa",
+      "aceita_nome_ou_frase": true,
+      "personalizacao": "Frase, versículo ou nome",
+      "ocasioes": [
+        "Dia das Mães",
+        "Dia da Mulher",
+        "Aniversário"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/DXFrjOxDIFs/",
+      "data_post": "2026-04-13"
+    },
+    {
+      "ordem": 21,
+      "id": "chaveiro-jesus",
+      "titulo": "Jesus em miniatura",
+      "resumo": "Figura delicada, com túnica branca e sandálias.",
+      "descricao": "Uma figura pequena e cheia de ternura, com rosto sereno e acabamento caprichado. Boa para ter por perto ou oferecer como lembrança.",
+      "categorias": [
+        "fe"
+      ],
+      "imagem": "img/chaveiro-jesus.jpg",
+      "conjunto_da_foto": "Miniatura de Jesus",
+      "aceita_nome_ou_frase": false,
+      "personalizacao": "Modelo pronto; consulte a versão chaveiro",
+      "ocasioes": [
+        "Lembrança de batismo",
+        "Natal",
+        "Grupo de oração"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/Dg522cyH9Ak/",
+      "data_post": "2026-12-13"
+    },
+    {
+      "ordem": 22,
+      "id": "kit-dra-cookies",
+      "titulo": "Kit profissional da saúde",
+      "resumo": "Caneca com tampa e colher, base de coração e biscoitos.",
+      "descricao": "Caneca e biscoitos para o intervalo do plantão. O estetoscópio desenha um coração ao lado do nome.",
+      "categorias": [
+        "saude"
+      ],
+      "imagem": "img/kit-dra-cookies.jpg",
+      "conjunto_da_foto": "Caneca com tampa de madeira e colher, base de coração e biscoitos com laço",
+      "aceita_nome_ou_frase": true,
+      "personalizacao": "Nome e título",
+      "ocasioes": [
+        "Formatura",
+        "Dia da enfermagem",
+        "Agradecimento ao médico"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/DWsATtrjbsq/",
+      "data_post": "2026-04-03"
+    },
+    {
+      "ordem": 23,
+      "id": "caneca-chaveiro-jardim",
+      "titulo": "Caneca e chaveiro jardim",
+      "resumo": "Nome em dourado, flores e passarinho.",
+      "descricao": "Um jardim de tulipas, lavandas e flores laranja, com passarinho azul. O nome em tom dourado dá o destaque.",
+      "categorias": [
+        "mulheres"
+      ],
+      "imagem": "img/caneca-chaveiro-jardim.jpg",
+      "conjunto_da_foto": "Caneca branca e chaveiro redondo com a mesma arte",
+      "aceita_nome_ou_frase": true,
+      "personalizacao": "Nome e sobrenome",
+      "ocasioes": [
+        "Aniversário",
+        "Dia das Mães",
+        "Amiga"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/Db9MCqxDlYc/",
+      "data_post": "2026-08-12"
+    },
+    {
+      "ordem": 24,
+      "id": "urso-box-vermelha",
+      "titulo": "Urso com Box Love vermelha",
+      "resumo": "Pelúcia em caixa de madeira com topo Te amo.",
+      "descricao": "O urso segura a Box Love vermelha dentro de uma caixa de madeira com fita. O topo Te amo já entrega o recado.",
+      "categorias": [
+        "amor"
+      ],
+      "imagem": "img/urso-box-vermelha.jpg",
+      "conjunto_da_foto": "Urso de pelúcia, Box Love vermelha, caixa de madeira e topo Te amo",
+      "aceita_nome_ou_frase": false,
+      "personalizacao": "Cor da box",
+      "ocasioes": [
+        "Dia dos Namorados",
+        "Aniversário de namoro"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/DZGZwzesgxA/",
+      "data_post": "2026-06-02"
+    },
+    {
+      "ordem": 25,
+      "id": "xicaras-par",
+      "titulo": "Par de xícaras rosa e azul",
+      "resumo": "Duas xícaras com pires e colheres de coração.",
+      "descricao": "Uma rosa e outra azul, com pires trocados para combinar. Pires, alças e colheres trazem corações.",
+      "categorias": [
+        "cafe",
+        "amor"
+      ],
+      "imagem": "img/xicaras-par.jpg",
+      "conjunto_da_foto": "Duas xícaras, dois pires e duas colheres",
+      "aceita_nome_ou_frase": false,
+      "personalizacao": "Modelo pronto",
+      "ocasioes": [
+        "Casamento",
+        "Casa nova",
+        "Bodas"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/DWv_P-jDg7m/",
+      "data_post": "2026-04-05"
+    },
+    {
+      "ordem": 26,
+      "id": "caneca-gold-mulher",
+      "titulo": "Caneca Gold mulher extraordinária",
+      "resumo": "Borda e alça douradas, com flores.",
+      "descricao": "Da linha Gold, com borda e alça douradas. Flores coloridas cercam a dedicatória para uma mulher extraordinária.",
+      "categorias": [
+        "mulheres",
+        "fe"
+      ],
+      "imagem": "img/caneca-gold-mulher.jpg",
+      "conjunto_da_foto": "Caneca branca com borda e alça douradas",
+      "aceita_nome_ou_frase": true,
+      "personalizacao": "Frase, nome ou foto",
+      "ocasioes": [
+        "Dia da Mulher",
+        "Dia das Mães",
+        "Aniversário"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/DVyvnjOjp6z/",
+      "data_post": "2026-03-12"
+    },
+    {
+      "ordem": 27,
+      "id": "caneca-isaias",
+      "titulo": "Caneca Isaías 41:10",
+      "resumo": "Versículo completo, com tampa e colher rosa.",
+      "descricao": "Não temas, porque eu sou contigo: o versículo completo para ler a cada café. Rosa e borboleta suavizam a arte.",
+      "categorias": [
+        "fe"
+      ],
+      "imagem": "img/caneca-isaias.jpg",
+      "conjunto_da_foto": "Caneca com tampa, base e colher rosa",
+      "aceita_nome_ou_frase": true,
+      "personalizacao": "Versículo ou nome",
+      "ocasioes": [
+        "Quem precisa de força",
+        "Aniversário",
+        "Batismo"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/DXFrZHRjDIY/",
+      "data_post": "2026-04-13"
+    },
+    {
+      "ordem": 28,
+      "id": "xicara-saude",
+      "titulo": "Xícara com tampa e colher dourada",
+      "resumo": "Nome, estetoscópio e tampa de madeira.",
+      "descricao": "Pequena e elegante, com tampa de madeira e colher dourada de coração. O desenho une estetoscópio e batimento.",
+      "categorias": [
+        "saude",
+        "cafe"
+      ],
+      "imagem": "img/xicara-saude.jpg",
+      "conjunto_da_foto": "Xícara, tampa de madeira e colher dourada; a base aparece na foto",
+      "aceita_nome_ou_frase": true,
+      "personalizacao": "Nome",
+      "ocasioes": [
+        "Formatura na saúde",
+        "Consultório",
+        "Aniversário"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/DVrzF1XjAFg/",
+      "data_post": "2026-03-09"
+    },
+    {
+      "ordem": 29,
+      "id": "urso-box-preta",
+      "titulo": "Urso com Box Love preta",
+      "resumo": "Pelúcia em caixa preta com balão dourado.",
+      "descricao": "Preto e dourado para quem prefere um presente mais sofisticado. O urso vem com a Box Love e balão metalizado.",
+      "categorias": [
+        "amor"
+      ],
+      "imagem": "img/urso-box-preta.jpg",
+      "conjunto_da_foto": "Urso de pelúcia, Box Love preta, caixa com laço e balão dourado",
+      "aceita_nome_ou_frase": false,
+      "personalizacao": "Cor da box",
+      "ocasioes": [
+        "Dia dos Namorados",
+        "Aniversário de casamento"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/DZGZ7KhMjJK/",
+      "data_post": "2026-06-02"
+    },
+    {
+      "ordem": 30,
+      "id": "caneca-inicial-colher",
+      "titulo": "Caneca inicial com colher",
+      "resumo": "Letra rosa, nome, colher e tampa de madeira.",
+      "descricao": "A letra grande em rosa combina com o interior, a alça e a colher. O nome passa por cima, em escrita fina.",
+      "categorias": [
+        "mulheres",
+        "cafe"
+      ],
+      "imagem": "img/caneca-inicial-colher.jpg",
+      "conjunto_da_foto": "Caneca com colher rosa e tampa de madeira",
+      "aceita_nome_ou_frase": true,
+      "personalizacao": "Inicial e nome",
+      "ocasioes": [
+        "Aniversário",
+        "Amiga",
+        "Colega de trabalho"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/DV4fpf5gZ3X/",
+      "data_post": "2026-03-14"
+    },
+    {
+      "ordem": 31,
+      "id": "caneca-gold-voce",
+      "titulo": "Caneca Gold lugar incrível",
+      "resumo": "Frase sobre autocuidado, com acabamento dourado.",
+      "descricao": "Um lembrete de autocuidado: cuidar todos os dias desse lugar incrível que é você. Com flores e acabamento dourado.",
+      "categorias": [
+        "mulheres"
+      ],
+      "imagem": "img/caneca-gold-voce.jpg",
+      "conjunto_da_foto": "Caneca branca com borda e alça douradas",
+      "aceita_nome_ou_frase": true,
+      "personalizacao": "Frase, nome ou foto",
+      "ocasioes": [
+        "Dia da Mulher",
+        "Amiga",
+        "Presente para si"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/DVygmozjfH0/",
+      "data_post": "2026-03-12"
+    },
+    {
+      "ordem": 32,
+      "id": "xicara-coracao-rosa",
+      "titulo": "Xícara coração rosa",
+      "resumo": "Alça em formato de coração, com pires.",
+      "descricao": "A versão em rosa da xícara de coração, com formato irregular e corações espalhados pelo pires.",
+      "categorias": [
+        "cafe",
+        "amor"
+      ],
+      "imagem": "img/xicara-coracao-rosa.jpg",
+      "conjunto_da_foto": "Xícara e pires decorados com corações",
+      "aceita_nome_ou_frase": false,
+      "personalizacao": "Modelo pronto",
+      "ocasioes": [
+        "Quem ama café",
+        "Casa nova",
+        "Dia dos Namorados"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/DWv-ltPjh4e/",
+      "data_post": "2026-04-05"
+    },
+    {
+      "ordem": 33,
+      "id": "caneca-mulher-incrivel",
+      "titulo": "Caneca Uma mulher incrível",
+      "resumo": "Tulipa, tampa de madeira e colher rosa.",
+      "descricao": "Um coração de ouro e um presente de Deus em nossas vidas: a mensagem diz tudo. Uma tulipa acompanha o texto.",
+      "categorias": [
+        "mulheres",
+        "fe"
+      ],
+      "imagem": "img/caneca-mulher-incrivel.jpg",
+      "conjunto_da_foto": "Caneca com tampa de madeira e colher rosa",
+      "aceita_nome_ou_frase": true,
+      "personalizacao": "Frase ou nome",
+      "ocasioes": [
+        "Dia das Mães",
+        "Dia da Mulher",
+        "Sogra ou avó"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/DV4fmd6gf5a/",
+      "data_post": "2026-03-14"
+    },
+    {
+      "ordem": 34,
+      "id": "caneca-mulher-virtuosa",
+      "titulo": "Caneca Mulher virtuosa",
+      "resumo": "Provérbios 31:10 com tulipa.",
+      "descricao": "O texto de Provérbios 31:10 ao lado de uma tulipa. Simples, bonita e cheia de significado.",
+      "categorias": [
+        "fe",
+        "mulheres"
+      ],
+      "imagem": "img/caneca-mulher-virtuosa.jpg",
+      "conjunto_da_foto": "Caneca branca",
+      "aceita_nome_ou_frase": true,
+      "personalizacao": "Versículo ou nome",
+      "ocasioes": [
+        "Dia da Mulher",
+        "Dia das Mães",
+        "Grupo de mulheres"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/DVxIGlojLqD/",
+      "data_post": "2026-03-11"
+    },
+    {
+      "ordem": 35,
+      "id": "caneca-inicial",
+      "titulo": "Caneca inicial",
+      "resumo": "Letra em destaque com o nome por cima.",
+      "descricao": "Uma inicial rosa bem grande com o nome por cima. Escolha certeira para presentear sem errar.",
+      "categorias": [
+        "mulheres"
+      ],
+      "imagem": "img/caneca-inicial.jpg",
+      "conjunto_da_foto": "Caneca branca",
+      "aceita_nome_ou_frase": true,
+      "personalizacao": "Inicial e nome",
+      "ocasioes": [
+        "Aniversário",
+        "Amigo secreto",
+        "Equipe de trabalho"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/DVxH9tqjCzA/",
+      "data_post": "2026-03-11"
+    },
+    {
+      "ordem": 36,
+      "id": "caneca-pequeno-principe",
+      "titulo": "Caneca Pequeno Príncipe",
+      "resumo": "Céu estrelado e mensagem de carinho.",
+      "descricao": "Céu estrelado, raposa e estrela cadente em volta de toda a caneca. A mensagem fala de coragem e de estar sempre perto.",
+      "categorias": [
+        "familia"
+      ],
+      "imagem": "img/caneca-pequeno-principe.jpg",
+      "conjunto_da_foto": "Caneca branca com arte em toda a volta",
+      "aceita_nome_ou_frase": true,
+      "personalizacao": "Nome",
+      "ocasioes": [
+        "Filhos",
+        "Afilhados",
+        "Quem ama a história"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/DVtyaZPAe1L/",
+      "data_post": "2026-03-10"
+    },
+    {
+      "ordem": 37,
+      "id": "caneca-pascoa",
+      "titulo": "Caneca Feliz Páscoa",
+      "resumo": "Listrada, com tampa de madeira e colher dourada.",
+      "descricao": "Listras em tons de bege e orelhinhas de coelho na palavra Páscoa. Depois da data, continua linda no café.",
+      "categorias": [
+        "pascoa"
+      ],
+      "imagem": "img/caneca-pascoa.jpg",
+      "conjunto_da_foto": "Caneca listrada, tampa de madeira e colher dourada",
+      "aceita_nome_ou_frase": true,
+      "personalizacao": "Nome ou frase",
+      "ocasioes": [
+        "Páscoa",
+        "Lembrança para equipe"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/DV2GzH_DFXO/",
+      "data_post": "2026-03-13"
+    },
+    {
+      "ordem": 38,
+      "id": "caneca-pascoa-bombons",
+      "titulo": "Caneca de Páscoa com bombons",
+      "resumo": "A caneca listrada já recheada de chocolates.",
+      "descricao": "A caneca de Páscoa já cheia de bombons, pronta para entregar no lugar do ovo tradicional.",
+      "categorias": [
+        "pascoa"
+      ],
+      "imagem": "img/caneca-pascoa-bombons.jpg",
+      "conjunto_da_foto": "Caneca listrada, tampa de madeira, colher dourada e bombons",
+      "aceita_nome_ou_frase": true,
+      "personalizacao": "Nome ou frase; consulte os bombons",
+      "ocasioes": [
+        "Páscoa",
+        "Professores",
+        "Clientes e equipe"
+      ],
+      "preco": null,
+      "prazo": null,
+      "nota": null,
+      "avaliacoes": 0,
+      "instagram": "https://www.instagram.com/p/DV2GwdDjHMf/",
+      "data_post": "2026-03-13"
+    }
+  ]
+}
