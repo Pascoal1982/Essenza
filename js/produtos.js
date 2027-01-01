@@ -16,6 +16,7 @@
   instagram       link do post
 */
 const CATEGORIAS = [
+  { id: "volta-as-aulas", nome: "Volta às Aulas" },
   { id: "saude", nome: "Saúde" },
   { id: "professores", nome: "Professores" },
   { id: "padrinhos", nome: "Dindos" },
@@ -101,7 +102,7 @@ const PRODUTOS = [
   {
     id: "caneca-professora",
     nome: "Caneca para professores",
-    categorias: ["professores"],
+    categorias: ["professores", "volta-as-aulas"],
     resumo: "Inicial, nome e flores, com frase sobre ensinar.",
     descricao: "De um lado, a inicial e o nome. Do outro, a frase Ensinar faz florescer o mundo, entre flores e borboletas.",
     itens: "Caneca branca com arte dos dois lados; a foto mostra frente e verso",
@@ -213,7 +214,7 @@ const PRODUTOS = [
   {
     id: "caneca-chaveiro-inicial",
     nome: "Caneca e chaveiro inicial",
-    categorias: ["mulheres"],
+    categorias: ["mulheres", "volta-as-aulas"],
     resumo: "Letra grande, nome e florzinhas do campo.",
     descricao: "A inicial rosa aparece grande, com o nome escrito à mão por cima. Lavanda e flores do campo se espalham pela peça.",
     itens: "Caneca branca e chaveiro redondo com a mesma arte",
@@ -507,7 +508,7 @@ const PRODUTOS = [
   {
     id: "caneca-inicial",
     nome: "Caneca inicial",
-    categorias: ["mulheres"],
+    categorias: ["mulheres", "volta-as-aulas"],
     resumo: "Letra em destaque com o nome por cima.",
     descricao: "Uma inicial rosa bem grande com o nome por cima. Escolha certeira para presentear sem errar.",
     itens: "Caneca branca",
@@ -521,7 +522,7 @@ const PRODUTOS = [
   {
     id: "caneca-pequeno-principe",
     nome: "Caneca Pequeno Príncipe",
-    categorias: ["familia"],
+    categorias: ["familia", "volta-as-aulas"],
     resumo: "Céu estrelado e mensagem de carinho.",
     descricao: "Céu estrelado, raposa e estrela cadente em volta de toda a caneca. A mensagem fala de coragem e de estar sempre perto.",
     itens: "Caneca branca com arte em toda a volta",
