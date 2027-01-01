@@ -34,7 +34,7 @@ O `produtos.json` é o levantamento original de onde o catálogo foi importado. 
 
 - **Fotos:** coloque os arquivos em `img/`, de preferência em pé (3:4 ou 4:5) e com menos de 200 KB. Maiúsculas e minúsculas no nome do arquivo fazem diferença no GitHub Pages.
 - **Baixar fotos do Instagram:** `bash baixar-imagens.sh lista-imagens.txt img`. A lista tem uma foto por linha, no formato `nome.jpg<TAB>link`, e os links expiram.
-- **Logo:** substitua `img/logo.jpg` por outra imagem quadrada com o mesmo nome. A atual veio do perfil do Instagram e tem 150x150 pixels; uma versão com 400x400 ou mais fica mais nítida no celular.
+- **Logo:** substitua `img/logo.jpg` por outra imagem quadrada com o mesmo nome. A atual tem 400x400 pixels; use esse tamanho ou maior para ficar nítida no celular.
 - **WhatsApp:** mude a constante `WHATSAPP` em `js/app.js` e o link do rodapé no `index.html`.
 
 ## Estrutura
