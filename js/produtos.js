@@ -249,7 +249,7 @@ const PRODUTOS = [
     categorias: ["volta-as-aulas"],
     resumo: "45 etiquetas em papel fotográfico adesivo.",
     descricao: "Para cadernos, livros e pastas. O Kit 1 traz 8 etiquetas de 8x3 cm, 16 de 5x3 cm e 21 de 5x2 cm.",
-    itens: "Tabela com os kits 1 e 2",
+    itens: "Tabela do Kit 1",
     ocasioes: ["Volta às aulas"],
     personalizacao: "Nome, escola, série e tema",
     campo: true,
