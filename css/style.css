@@ -193,7 +193,7 @@ main > h2 { font-size: 1.875rem; margin-bottom: 16px; }
   .subtitulo { font-size: 1rem; }
   .selos { margin-top: 14px; }
   .card { flex-direction: row; }
-  .card-foto { width: 42%; aspect-ratio: auto; min-height: 400px; max-height: 520px; /* não estica ao abrir os detalhes */ }
+  .card-foto { width: 42%; aspect-ratio: auto; min-height: 400px; max-height: 560px; /* não estica ao abrir os detalhes */ }
   .sacola { margin: auto; border-radius: 18px; }
 }
 
