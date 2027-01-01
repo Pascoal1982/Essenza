@@ -37,12 +37,36 @@
     </div>
   </header>
 
+  <!-- Cada destaque abre a categoria do data-categoria (um id de CATEGORIAS, em js/produtos.js).
+       Para tirar uma campanha, apague o article dela: os botões de baixo se ajustam sozinhos. -->
+  <section class="banner" id="banner" aria-label="Destaques">
+    <div class="banner-faixa" id="banner-faixa">
+      <article class="destaque destaque-rosa" data-categoria="volta-as-aulas">
+        <div>
+          <h2>Volta às Aulas</h2>
+          <p>Etiquetas, estojos e chaveiros com o nome da criança.</p>
+          <button class="botao" type="button" aria-label="Conferir Volta às Aulas">Conferir</button>
+        </div>
+        <img src="img/kit-escolar-nome.jpg" alt="Kit escolar pink com réguas, tags e clipes com o nome Maria" style="object-position: 50% 28%">
+      </article>
+      <article class="destaque destaque-lilas" data-categoria="personalizados-3d">
+        <div>
+          <h2>Personalizados 3D</h2>
+          <p>Porta-canetas, chaveiros e miniaturas feitos em impressora 3D.</p>
+          <button class="botao" type="button" aria-label="Conferir Personalizados 3D">Conferir</button>
+        </div>
+        <img src="img/porta-canetas-nome.jpg" alt="Porta-canetas lilás com o nome Sophie em letras grandes">
+      </article>
+    </div>
+    <div class="banner-controles" id="banner-controles" hidden></div>
+  </section>
+
   <nav class="filtros" aria-label="Categorias">
     <div class="filtros-lista" id="filtros"></div>
   </nav>
 
   <main>
-    <h2 id="titulo-categoria">Todos</h2>
+    <h2 id="titulo-categoria" tabindex="-1">Todos</h2>
     <div class="grade" id="grade"></div>
     <noscript>Ative o JavaScript do navegador para ver os produtos.</noscript>
   </main>

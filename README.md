@@ -8,6 +8,7 @@ Site estático em HTML, CSS e JavaScript puro, sem dependências nem etapa de bu
 
 - Clique na foto para ampliar na própria página, com zoom e botão de adicionar à sacola
 - Produtos com foto, detalhes e link para o post no Instagram
+- Banner rotativo com as campanhas em destaque; o botão "Conferir" já filtra a categoria
 - Filtro por categoria: Volta às Aulas, Personalizados 3D, Saúde, Professores, Dindos, Amor, Para ela, Família, Fé, Hora do café, Páscoa
 - Campo de personalização na foto ampliada, nos produtos que aceitam
 - Barra fixa com quantidade de itens e valor estimado

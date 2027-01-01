@@ -322,9 +322,67 @@ window.addEventListener("popstate", () => {
   if (el("ampliada").open) el("ampliada").close();
 });
 
+/* ---------- Banner de destaques ---------- */
+
+function iniciarBanner() {
+  const faixa = el("banner-faixa");
+  const destaques = [...faixa.children];
+
+  destaques.forEach((destaque) => {
+    destaque.querySelector("button").addEventListener("click", () => {
+      const categoria = CATEGORIAS.find((c) => c.id === destaque.dataset.categoria);
+      filtrar(categoria);
+      el("filtros").querySelector(`[data-categoria="${categoria.id}"]`).scrollIntoView({ block: "nearest", inline: "center" });
+      document.querySelector("main").scrollIntoView();
+      el("titulo-categoria").focus({ preventScroll: true });
+    });
+  });
+  if (destaques.length < 2) return;
+
+  const semMovimento = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const atual = () => Math.round(faixa.scrollLeft / faixa.clientWidth);
+  // Rola só a faixa: scrollIntoView moveria a página junto.
+  const mostrar = (n) => faixa.scrollTo({ left: n * faixa.clientWidth, behavior: semMovimento ? "auto" : "smooth" });
+
+  const pausa = criar("button", "banner-pausa");
+  pausa.type = "button";
+  let parado;
+  const parar = (valor) => {
+    parado = valor;
+    pausa.classList.toggle("parado", parado);
+    pausa.setAttribute("aria-label", parado ? "Girar os destaques" : "Pausar os destaques");
+  };
+  pausa.addEventListener("click", () => parar(!parado));
+  parar(semMovimento);
+
+  const pontos = destaques.map((destaque, n) => {
+    const ponto = criar("button");
+    ponto.type = "button";
+    ponto.setAttribute("aria-label", `Mostrar ${destaque.querySelector("h2").textContent}`);
+    ponto.addEventListener("click", () => {
+      parar(true);
+      mostrar(n);
+    });
+    return ponto;
+  });
+  const marcar = () => pontos.forEach((ponto, n) => ponto.setAttribute("aria-current", String(n === atual())));
+  faixa.addEventListener("scroll", marcar, { passive: true });
+  marcar();
+  el("banner-controles").append(...pontos, pausa);
+  el("banner-controles").hidden = false;
+
+  // Quem arrasta ou toca no banner assume o controle: ele para de girar sozinho.
+  faixa.addEventListener("pointerdown", () => parar(true));
+  setInterval(() => {
+    const emUso = faixa.matches(":hover, :focus-within") || document.hidden || document.querySelector("dialog[open]");
+    if (!parado && !emUso) mostrar((atual() + 1) % destaques.length);
+  }, 6000);
+}
+
 /* ---------- Início ---------- */
 
 criarFiltros();
+iniciarBanner();
 el("grade").append(...cards.map(({ no }) => no));
 filtrar(FILTROS[0]);
 atualizarSacola();
