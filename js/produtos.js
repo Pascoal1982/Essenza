@@ -328,14 +328,14 @@ const PRODUTOS = [
     id: "chaveiro-jesus",
     nome: "Jesus em miniatura",
     categorias: ["fe"],
-    resumo: "Figura delicada, com túnica branca e sandálias.",
+    resumo: "Figura delicada, com túnica branca, faixa vermelha e sandálias.",
     descricao: "Uma figura pequena e cheia de ternura, com rosto sereno e acabamento caprichado. Boa para ter por perto ou oferecer como lembrança.",
     itens: "Miniatura de Jesus",
     ocasioes: ["Lembrança de batismo", "Natal", "Grupo de oração"],
     personalizacao: "Modelo pronto; consulte a versão chaveiro",
     campo: false,
     preco: null,
-    imagem: "img/chaveiro-jesus.jpg",
+    imagem: "img/jesus-miniatura.jpg",
     instagram: "https://www.instagram.com/p/Dg522cyH9Ak/"
   },
   {
