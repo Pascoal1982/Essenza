@@ -26,6 +26,9 @@ Edite a lista `PRODUTOS` em [`js/produtos.js`](js/produtos.js). Cada campo está
 ```js
 preco: null,    // mostra "Preço sob consulta"
 preco: 49.90,   // mostra "A partir de R$ 49,90"
+
+preco: 49.90,
+precoFixo: true, // mostra só "R$ 49,90"
 ```
 
 Produtos sem preço ficam fora da soma e aparecem como "A consultar" na sacola e no pedido.

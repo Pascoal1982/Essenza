@@ -105,9 +105,9 @@ function criarDetalhes(produto) {
 }
 
 function textoPreco(produto) {
-  return produto.preco === null
-    ? [criar("strong", "", "Preço sob consulta")]
-    : ["A partir de ", criar("strong", "", real(produto.preco))];
+  if (produto.preco === null) return [criar("strong", "", "Preço sob consulta")];
+  const valor = criar("strong", "", real(produto.preco));
+  return produto.precoFixo ? [valor] : ["A partir de ", valor];
 }
 
 function preencherOpcoes(seletor, produto) {

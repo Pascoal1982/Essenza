@@ -14,6 +14,7 @@
   opcoes          (se houver) escolhas do cliente, ex.: ["Kit completo", "Por peças"]
   preco           número com PONTO nos centavos, sem "R$" (ex.: 49.90),
                   ou null para mostrar "Preço sob consulta"
+  precoFixo       (se houver) true mostra só o preço, sem "A partir de"
   imagem          caminho da foto
   instagram       link do post, ou null se não houver
 */
@@ -547,7 +548,8 @@ const PRODUTOS = [
     ocasioes: ["Batizado", "Catequese", "Eventos da igreja", "Natal"],
     personalizacao: "Cartão personalizado conforme a ocasião",
     campo: false,
-    preco: null,
+    preco: 22.99,
+    precoFixo: true,
     imagem: "img/jesus-miniatura.jpg",
     instagram: "https://www.instagram.com/p/Dg522cyH9Ak/"
   },
@@ -562,6 +564,7 @@ const PRODUTOS = [
     personalizacao: "Acompanha cartão com mensagem",
     campo: false,
     preco: 12.90,
+    precoFixo: true,
     imagem: "img/chaveiro-jesus-coracao.jpg",
     instagram: null
   },
