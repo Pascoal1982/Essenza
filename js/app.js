@@ -210,6 +210,12 @@ function criarItemSacola(item) {
   const produto = produtoPorId.get(item.id);
   const linha = criar("li", "item");
 
+  const foto = criar("img", "item-foto");
+  foto.alt = ""; // o nome do produto já vem escrito ao lado
+  foto.decoding = "sync"; // a lista é refeita a cada mudança; evita a foto piscar
+  foto.addEventListener("error", () => { foto.src = "img/sem-foto.svg"; }, { once: true });
+  foto.src = produto.imagem;
+
   const dados = criar("div", "item-dados");
   dados.append(criar("p", "item-nome", produto.nome));
   if (item.opcao) dados.append(criar("p", "item-personalizacao", `Opção: ${item.opcao}`));
@@ -235,7 +241,7 @@ function criarItemSacola(item) {
   mais.addEventListener("click", () => mudar(1, 1));
   quantidade.append(menos, criar("span", "", item.quantidade), mais);
 
-  linha.append(dados, quantidade, criar("p", "item-valor", textoSubtotal(item)));
+  linha.append(foto, dados, quantidade, criar("p", "item-valor", textoSubtotal(item)));
   return linha;
 }
 

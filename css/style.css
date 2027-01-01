@@ -171,8 +171,9 @@ main > h2 { font-size: 1.875rem; margin-bottom: 16px; }
 .sacola-topo h2 { font-size: 1.75rem; }
 .fechar { width: 44px; height: 44px; border: 0; border-radius: 50%; background: var(--fundo); font-size: 1.5rem; line-height: 1; }
 .sacola-vazia { padding: 12px 0 28px; color: var(--texto-suave); }
-.item { display: grid; grid-template-columns: 1fr auto; gap: 8px 12px; align-items: center; padding: 14px 0; border-top: 1px solid var(--areia); }
-.item-dados { grid-column: 1 / -1; min-width: 0; }
+.item { display: grid; grid-template-columns: 80px 1fr auto; gap: 8px 12px; align-items: center; padding: 14px 0; border-top: 1px solid var(--areia); }
+.item-foto { grid-row: 1 / span 2; align-self: start; width: 80px; height: 100px; object-fit: contain; border-radius: 10px; background: var(--fundo); }
+.item-dados { grid-column: 2 / -1; min-width: 0; }
 .item-nome { font-weight: 600; }
 .item-personalizacao { font-size: .875rem; color: var(--texto-suave); overflow-wrap: anywhere; }
 .item-valor { font-weight: 600; }
