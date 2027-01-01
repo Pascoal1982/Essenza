@@ -17,6 +17,7 @@
 */
 const CATEGORIAS = [
   { id: "volta-as-aulas", nome: "Volta às Aulas" },
+  { id: "personalizados-3d", nome: "Personalizados 3D" },
   { id: "saude", nome: "Saúde" },
   { id: "professores", nome: "Professores" },
   { id: "padrinhos", nome: "Dindos" },
@@ -130,7 +131,7 @@ const PRODUTOS = [
   {
     id: "porta-canetas-jaleco",
     nome: "Porta-canetas jaleco",
-    categorias: ["saude"],
+    categorias: ["saude", "personalizados-3d"],
     resumo: "Jaleco com estetoscópio e base com nome em relevo.",
     descricao: "Um jaleco em miniatura, com estetoscópio e bolsos, que organiza as canetas do consultório. O nome fica em relevo na base.",
     itens: "Porta-canetas em formato de jaleco com base",

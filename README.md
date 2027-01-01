@@ -7,7 +7,7 @@ Site estático em HTML, CSS e JavaScript puro, sem dependências nem etapa de bu
 ## Funcionalidades
 
 - 38 produtos com foto, detalhes e link para o post no Instagram
-- Filtro por categoria: Volta às Aulas, Saúde, Professores, Dindos, Amor, Para ela, Família, Fé, Hora do café, Páscoa
+- Filtro por categoria: Volta às Aulas, Personalizados 3D, Saúde, Professores, Dindos, Amor, Para ela, Família, Fé, Hora do café, Páscoa
 - Campo de personalização nos produtos que aceitam
 - Barra fixa com quantidade de itens e valor estimado
 - Sacola com ajuste de quantidade e escolha entre Pix e Cartão, mantida no navegador entre visitas
