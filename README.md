@@ -6,7 +6,7 @@ Site estático em HTML, CSS e JavaScript puro, sem dependências nem etapa de bu
 
 ## Funcionalidades
 
-- Clique na foto para abrir a imagem ampliada em outra aba
+- Clique na foto para ampliar na própria página, com zoom e botão de adicionar à sacola
 - Produtos com foto, detalhes e link para o post no Instagram
 - Filtro por categoria: Volta às Aulas, Personalizados 3D, Saúde, Professores, Dindos, Amor, Para ela, Família, Fé, Hora do café, Páscoa
 - Campo de personalização nos produtos que aceitam

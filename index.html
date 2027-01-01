@@ -76,6 +76,24 @@
     </div>
   </dialog>
 
+  <dialog class="ampliada" id="ampliada" aria-labelledby="ampliada-nome">
+    <button class="fechar" id="fechar-ampliada" type="button" aria-label="Fechar foto">&times;</button>
+    <div class="ampliada-foto" id="ampliada-foto">
+      <button class="ampliada-zoom" id="ampliada-zoom" type="button" aria-label="Aproximar a foto" aria-pressed="false">
+        <img id="ampliada-img" alt="">
+      </button>
+    </div>
+    <div class="ampliada-dados">
+      <h2 id="ampliada-nome"></h2>
+      <p class="card-preco" id="ampliada-preco"></p>
+      <label class="campo" id="ampliada-campo">Personalização (opcional)
+        <span class="campo-dica" id="ampliada-dica"></span>
+        <input id="ampliada-texto" type="text" maxlength="120" placeholder="Escreva aqui" autocomplete="off">
+      </label>
+      <button class="botao botao-largo" id="ampliada-adicionar" type="button">Adicionar à sacola</button>
+    </div>
+  </dialog>
+
   <p class="so-leitor" id="anuncio" aria-live="polite"></p>
 
   <script src="js/produtos.js"></script>

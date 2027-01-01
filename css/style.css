@@ -74,14 +74,15 @@ main { max-width: var(--largura); margin: 0 auto; padding: 24px 16px 40px; scrol
 main > h2 { font-size: 1.875rem; margin-bottom: 16px; }
 .grade { display: grid; gap: 14px; }
 .card { display: flex; flex-direction: column; background: var(--cartao); border: 1px solid var(--areia); border-radius: 14px; overflow: hidden; }
-.card-foto { position: relative; flex: none; aspect-ratio: 4 / 5; overflow: hidden; background: var(--areia); }
+.card-foto { position: relative; flex: none; padding: 0; border: 0; aspect-ratio: 4 / 5; overflow: hidden; background: var(--areia); }
 .card-foto img { position: absolute; inset: 0; width: 100%; height: 100%; }
 .foto-fundo { object-fit: cover; filter: blur(18px); transform: scale(1.15); /* esconde a borda clara do desfoque */ }
 .foto-inteira { object-fit: contain; }
-.card-foto[href] { cursor: zoom-in; }
+.card-foto { cursor: zoom-in; }
+.card-foto:disabled { cursor: default; }
 .card-foto:focus-visible { outline-offset: -3px; }
 .card-ampliar { position: absolute; right: 8px; bottom: 8px; padding: 3px 10px; border-radius: 99px; background: rgb(255 255 255 / .92); font-size: .75rem; font-weight: 600; color: var(--texto); }
-.card-foto:not([href]) .card-ampliar { display: none; }
+.card-foto:disabled .card-ampliar { display: none; }
 .card-corpo { flex: 1; min-width: 0; display: flex; flex-direction: column; padding: 14px; }
 .card .botao { padding: 0 8px; font-size: .9375rem; }
 .card h3 { font-size: 1.375rem; }
@@ -184,6 +185,35 @@ main > h2 { font-size: 1.875rem; margin-bottom: 16px; }
 .total strong { text-align: right; font-size: 1.375rem; }
 .aviso { margin-top: 8px; text-align: center; font-size: .8125rem; color: var(--texto-suave); }
 
+/* Foto ampliada */
+html:has(dialog[open]) { overflow: hidden; }
+.ampliada {
+  width: calc(100% - 24px);
+  max-width: 1000px;
+  height: 92vh;
+  height: 92dvh;
+  max-height: none;
+  margin: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 18px;
+  background: var(--cartao);
+  color: var(--texto);
+  overflow: hidden;
+}
+.ampliada[open] { display: flex; flex-direction: column; }
+.ampliada::backdrop { background: rgb(30 20 14 / .78); }
+.ampliada .fechar { position: absolute; top: 10px; right: 10px; z-index: 1; background: var(--cartao); box-shadow: 0 1px 6px rgb(59 44 32 / .3); }
+.ampliada-foto { flex: 1; min-height: 0; overflow: hidden; background: var(--areia); }
+.ampliada-zoom { display: block; width: 100%; height: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.ampliada-zoom:focus-visible { outline-offset: -3px; }
+.ampliada-zoom img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.aproximada { overflow: auto; overscroll-behavior: contain; }
+.aproximada .ampliada-zoom { width: 220%; height: 220%; cursor: zoom-out; }
+.ampliada-dados { flex: none; padding: 14px 16px calc(16px + env(safe-area-inset-bottom)); }
+.ampliada-dados h2 { font-size: 1.5rem; }
+.ampliada-dados .card-preco { margin: 4px 0 12px; }
+
 .so-leitor { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 
 @media (min-width: 720px) {
@@ -195,6 +225,10 @@ main > h2 { font-size: 1.875rem; margin-bottom: 16px; }
   .card { flex-direction: row; }
   .card-foto { width: 42%; aspect-ratio: auto; min-height: 400px; max-height: 560px; /* não estica ao abrir os detalhes */ }
   .sacola { margin: auto; border-radius: 18px; }
+  .ampliada { height: min(86vh, 780px); }
+  .ampliada[open] { flex-direction: row; }
+  .ampliada-dados { width: 320px; padding: 64px 24px 24px; overflow-y: auto; }
+  .ampliada-dados h2 { font-size: 1.875rem; }
 }
 
 /* Computador: loja e categorias na lateral, produtos em duas colunas */

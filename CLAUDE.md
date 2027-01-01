@@ -31,6 +31,7 @@ Textos do site, comentários, identificadores e mensagens de commit são em port
 
 ## Cuidados ao editar
 
+- Foto ampliada (`#ampliada`): usa o formulário do próprio card para adicionar à sacola e mantém os dois campos de texto iguais. Ela cria uma entrada no histórico para o botão voltar do celular fechar a janela.
 - Texto digitado pelo cliente entra na página só por `textContent`, nunca por `innerHTML`.
 - Os cards são criados uma vez e escondidos no filtro, para não apagar o que o cliente digitou. Não recrie a grade ao filtrar.
 - Layout: no celular, foto em cima do texto; a partir de 720px, foto à esquerda. A partir de 1000px o cabeçalho e as categorias vão para a lateral.

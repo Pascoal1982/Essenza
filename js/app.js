@@ -104,23 +104,27 @@ function criarDetalhes(produto) {
   return detalhes;
 }
 
+function textoPreco(produto) {
+  return produto.preco === null
+    ? [criar("strong", "", "Preço sob consulta")]
+    : ["A partir de ", criar("strong", "", real(produto.preco))];
+}
+
 function criarCard(produto) {
   const card = criar("article", "card");
 
   // A foto aparece inteira; uma cópia desfocada preenche o espaço que sobra em volta.
-  // Clicar nela abre a imagem em outra aba.
-  const moldura = criar("a", "card-foto");
-  moldura.href = produto.imagem;
-  moldura.target = "_blank";
-  moldura.rel = "noopener";
-  moldura.setAttribute("aria-label", `Ampliar foto: ${produto.nome} (abre em nova aba)`);
+  const moldura = criar("button", "card-foto");
+  moldura.type = "button";
+  moldura.setAttribute("aria-label", `Ampliar foto: ${produto.nome}`);
+  moldura.addEventListener("click", () => abrirAmpliada(produto, form));
   ["foto-fundo", "foto-inteira"].forEach((classe) => {
     const foto = criar("img", classe);
     foto.alt = classe === "foto-inteira" ? produto.nome : "";
     foto.loading = "lazy";
     foto.addEventListener("error", () => {
       foto.src = "img/sem-foto.svg";
-      moldura.removeAttribute("href"); // sem foto, não há o que ampliar
+      moldura.disabled = true; // sem foto, não há o que ampliar
     }, { once: true });
     foto.src = produto.imagem;
     moldura.append(foto);
@@ -129,8 +133,7 @@ function criarCard(produto) {
 
   const form = criar("form", "card-corpo");
   const preco = criar("p", "card-preco");
-  if (produto.preco === null) preco.append(criar("strong", "", "Preço sob consulta"));
-  else preco.append("A partir de ", criar("strong", "", real(produto.preco)));
+  preco.append(...textoPreco(produto));
 
   const rotulo = criar("label", "campo", "Personalização (opcional)");
   rotulo.append(criar("span", "campo-dica", produto.personalizacao));
@@ -249,6 +252,58 @@ function atualizarSacola() {
 function atualizarLink() {
   el("finalizar").href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(montarMensagem())}`;
 }
+
+/* ---------- Foto ampliada ---------- */
+
+let formAmpliado = null; // formulário do card cuja foto está aberta
+
+function abrirAmpliada(produto, form) {
+  formAmpliado = form;
+  el("ampliada-img").src = produto.imagem;
+  el("ampliada-img").alt = produto.nome;
+  el("ampliada-nome").textContent = produto.nome;
+  el("ampliada-preco").replaceChildren(...textoPreco(produto));
+  el("ampliada-dica").textContent = produto.personalizacao;
+  el("ampliada-campo").hidden = !produto.campo;
+  el("ampliada-texto").value = produto.campo ? form.querySelector("input").value : "";
+  aproximar(false);
+  el("ampliada").showModal();
+  // Entrada extra no histórico: o botão voltar do celular fecha a foto em vez de sair do site.
+  // Ela é reaproveitada entre as fotos. Não chame history.back() ao fechar: se o cliente abrir e
+  // fechar rápido, o navegador pode sair do site.
+  if (!history.state || !history.state.ampliada) history.pushState({ ampliada: true }, "");
+}
+
+function aproximar(ligado, x = 0.5, y = 0.5) {
+  const area = el("ampliada-foto");
+  area.classList.toggle("aproximada", ligado);
+  el("ampliada-zoom").setAttribute("aria-pressed", String(ligado));
+  // Centraliza o ponto tocado.
+  area.scrollLeft = x * area.scrollWidth - area.clientWidth / 2;
+  area.scrollTop = y * area.scrollHeight - area.clientHeight / 2;
+}
+
+el("ampliada-zoom").addEventListener("click", (evento) => {
+  const caixa = el("ampliada-zoom").getBoundingClientRect();
+  const ligar = !el("ampliada-foto").classList.contains("aproximada");
+  // Pelo teclado o clique não tem posição (detail 0): aproxima no centro.
+  if (evento.detail === 0) aproximar(ligar);
+  else aproximar(ligar, (evento.clientX - caixa.left) / caixa.width, (evento.clientY - caixa.top) / caixa.height);
+});
+el("ampliada-texto").addEventListener("input", () => {
+  formAmpliado.querySelector("input").value = el("ampliada-texto").value;
+});
+el("ampliada-adicionar").addEventListener("click", () => {
+  formAmpliado.requestSubmit();
+  el("ampliada").close();
+});
+el("fechar-ampliada").addEventListener("click", () => el("ampliada").close());
+el("ampliada").addEventListener("click", (evento) => {
+  if (evento.target === el("ampliada")) el("ampliada").close();
+});
+window.addEventListener("popstate", () => {
+  if (el("ampliada").open) el("ampliada").close();
+});
 
 /* ---------- Início ---------- */
 
