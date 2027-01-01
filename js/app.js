@@ -358,7 +358,7 @@ function iniciarBanner() {
   const pontos = destaques.map((destaque, n) => {
     const ponto = criar("button");
     ponto.type = "button";
-    ponto.setAttribute("aria-label", `Mostrar ${destaque.querySelector("h2").textContent}`);
+    ponto.setAttribute("aria-label", `Mostrar ${CATEGORIAS.find((c) => c.id === destaque.dataset.categoria).nome}`);
     ponto.addEventListener("click", () => {
       parar(true);
       mostrar(n);
