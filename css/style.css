@@ -185,7 +185,8 @@ main > h2 { font-size: 1.875rem; margin-bottom: 16px; }
 .pagamento input { width: 20px; height: 20px; accent-color: var(--oliva); }
 .total { display: flex; gap: 12px; justify-content: space-between; align-items: baseline; padding: 14px 0; border-top: 1px solid var(--areia); }
 .total strong { text-align: right; font-size: 1.375rem; }
-.aviso { margin-top: 8px; text-align: center; font-size: .8125rem; color: var(--texto-suave); }
+#finalizar { padding: 8px 12px; white-space: normal; }
+.aviso { text-wrap: balance; margin-top: 8px; text-align: center; font-size: .8125rem; color: var(--texto-suave); }
 
 /* Foto ampliada */
 html:has(dialog[open]) { overflow: hidden; }
