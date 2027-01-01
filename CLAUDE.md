@@ -33,6 +33,7 @@ Textos do site, comentários, identificadores e mensagens de commit são em port
 
 - Texto digitado pelo cliente entra na página só por `textContent`, nunca por `innerHTML`.
 - Os cards são criados uma vez e escondidos no filtro, para não apagar o que o cliente digitou. Não recrie a grade ao filtrar.
-- Fotos são cortadas em quadrado (`object-fit: cover`). Use arquivos com menos de 200 KB. Se a foto falhar, aparece `img/sem-foto.svg`.
+- Layout: card horizontal com a foto à esquerda, ocupando toda a altura do card. A partir de 1000px o cabeçalho e as categorias vão para a lateral.
+- As laterais das fotos são cortadas (`object-fit: cover`): prefira fotos em pé, com o produto no centro. Use arquivos com menos de 200 KB. Se a foto falhar, aparece `img/sem-foto.svg`.
 - Maiúsculas e minúsculas nos caminhos fazem diferença no GitHub Pages, mas não no Windows.
 - O layout é pensado primeiro para o celular: confira em 375 px e em tela grande. Mantenha os campos com fonte de pelo menos 16px, senão o iPhone dá zoom ao tocar.

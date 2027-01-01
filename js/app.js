@@ -177,6 +177,9 @@ function criarFiltros() {
     botao.addEventListener("click", () => {
       filtrar(categoria);
       botao.scrollIntoView({ block: "nearest", inline: "center" });
+      // Quem já rolou a página volta ao início da lista, senão cai no meio da nova categoria.
+      const lista = document.querySelector("main");
+      if (lista.getBoundingClientRect().top < 0) lista.scrollIntoView();
     });
     el("filtros").append(botao);
   });
