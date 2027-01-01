@@ -11,8 +11,8 @@ Site estático em HTML, CSS e JavaScript puro, sem dependências nem etapa de bu
 - Filtro por categoria: Volta às Aulas, Personalizados 3D, Saúde, Professores, Dindos, Amor, Para ela, Família, Fé, Hora do café, Páscoa
 - Campo de personalização na foto ampliada, nos produtos que aceitam
 - Barra fixa com quantidade de itens e valor estimado
-- Sacola com ajuste de quantidade e escolha entre Pix e Cartão, mantida no navegador entre visitas
-- Pedido enviado pelo WhatsApp com itens, personalizações, pagamento e valor estimado
+- Sacola com ajuste de quantidade, mantida no navegador entre visitas
+- Pedido enviado pelo WhatsApp com itens, personalizações e valor estimado; pagamento e entrega são combinados na conversa
 - Layout responsivo, pensado primeiro para o celular
 
 ## Como ver o site

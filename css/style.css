@@ -179,10 +179,6 @@ main > h2 { font-size: 1.875rem; margin-bottom: 16px; }
 .quantidade { display: flex; align-items: center; gap: 6px; }
 .quantidade span { min-width: 28px; text-align: center; }
 .quantidade button { width: 44px; height: 44px; border: 1px solid var(--borda-campo); border-radius: 8px; background: var(--cartao); font-size: 1.125rem; }
-.pagamento { padding: 14px 0; border: 0; border-top: 1px solid var(--areia); }
-.pagamento legend { float: left; width: 100%; margin-bottom: 8px; font-weight: 600; }
-.pagamento label { clear: both; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin-right: 24px; }
-.pagamento input { width: 20px; height: 20px; accent-color: var(--oliva); }
 .total { display: flex; gap: 12px; justify-content: space-between; align-items: baseline; padding: 14px 0; border-top: 1px solid var(--areia); }
 .total strong { text-align: right; font-size: 1.375rem; }
 #finalizar { padding: 8px 12px; white-space: normal; }

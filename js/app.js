@@ -61,7 +61,6 @@ function textoTotal() {
 }
 
 function montarMensagem() {
-  const pagamento = document.querySelector('input[name="pagamento"]:checked').value;
   const linhas = ["Olá, Essenza Presentes! Gostaria de fazer este pedido:", ""];
 
   sacola.forEach((item, n) => {
@@ -72,8 +71,8 @@ function montarMensagem() {
     linhas.push(`Subtotal: ${textoSubtotal(item)}`, "");
   });
 
-  linhas.push(`*Forma de pagamento:* ${pagamento}`);
-  linhas.push(`*Valor estimado:* ${textoTotal()}`);
+  linhas.push(`*Valor estimado:* ${textoTotal()}`, "");
+  linhas.push("Quero combinar a personalização, o pagamento e a entrega.");
   return linhas.join("\n");
 }
 
@@ -329,7 +328,4 @@ el("fechar-sacola").addEventListener("click", () => el("sacola").close());
 el("sacola").addEventListener("click", (evento) => {
   // Clique no fundo escurecido, fora da caixa.
   if (evento.target === el("sacola")) el("sacola").close();
-});
-document.querySelectorAll('input[name="pagamento"]').forEach((opcao) => {
-  opcao.addEventListener("change", atualizarLink);
 });
