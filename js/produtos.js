@@ -227,20 +227,6 @@ const PRODUTOS = [
     instagram: null
   },
   {
-    id: "etiquetas-escolares",
-    nome: "Etiquetas Escolares Personalizadas",
-    categorias: ["volta-as-aulas"],
-    resumo: "Kit único com 45 etiquetas, com nome, escola, série e personagem.",
-    descricao: "O kit traz 8 etiquetas de 8x3 cm, 16 de 5x3 cm e 21 de 5x2 cm, com o nome do seu filho ou da sua filha.",
-    itens: "Modelo das etiquetas nos três tamanhos",
-    ocasioes: ["Volta às aulas"],
-    personalizacao: "Nome, escola, série e tema",
-    campo: true,
-    preco: 30.00,
-    imagem: "img/etiquetas-escolares.jpg",
-    instagram: null
-  },
-  {
     id: "etiquetas-prova-dagua",
     nome: "Etiquetas à Prova d'Água",
     categorias: ["volta-as-aulas"],
