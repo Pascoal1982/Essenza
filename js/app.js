@@ -72,7 +72,7 @@ function montarMensagem() {
   });
 
   linhas.push(`*Valor estimado:* ${textoTotal()}`, "");
-  linhas.push("Quero combinar a personalização, o pagamento e a entrega.");
+  linhas.push("Quero combinar a personalização, o pagamento e a entrega ou envio.");
   return linhas.join("\n");
 }
 
