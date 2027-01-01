@@ -87,18 +87,20 @@ function criar(tag, classe, texto) {
 
 function criarDetalhes(produto) {
   const detalhes = criar("details", "detalhes");
-  const link = criar("a", "", "Ver no Instagram");
-  link.href = produto.instagram;
-  link.target = "_blank";
-  link.rel = "noopener";
-  link.setAttribute("aria-label", `Ver ${produto.nome} no Instagram`);
   detalhes.append(
     criar("summary", "", "Ver detalhes"),
     criar("p", "", produto.descricao),
     criar("p", "", `Na foto: ${produto.itens}.`),
-    criar("p", "", `Combina com: ${produto.ocasioes.join(", ")}.`),
-    link
+    criar("p", "", `Combina com: ${produto.ocasioes.join(", ")}.`)
   );
+  if (produto.instagram) {
+    const link = criar("a", "", "Ver no Instagram");
+    link.href = produto.instagram;
+    link.target = "_blank";
+    link.rel = "noopener";
+    link.setAttribute("aria-label", `Ver ${produto.nome} no Instagram`);
+    detalhes.append(link);
+  }
   return detalhes;
 }
 

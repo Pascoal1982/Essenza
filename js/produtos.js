@@ -13,7 +13,7 @@
   preco           número com PONTO nos centavos, sem "R$" (ex.: 49.90),
                   ou null para mostrar "Preço sob consulta"
   imagem          caminho da foto
-  instagram       link do post
+  instagram       link do post, ou null se não houver
 */
 const CATEGORIAS = [
   { id: "volta-as-aulas", nome: "Volta às Aulas" },
@@ -30,6 +30,20 @@ const CATEGORIAS = [
 ];
 
 const PRODUTOS = [
+  {
+    id: "tags-mochila",
+    nome: "Tags de Identificação para Mochila",
+    categorias: ["volta-as-aulas"],
+    resumo: "Tag em formato de mochilinha com nome e desenho.",
+    descricao: "Leve e resistente, ideal para a escola. A tag tem formato de mochila e leva um adesivo com o nome e o desenho da criança, quadrado ou redondo.",
+    itens: "Tags rosa, amarelas e roxas, com adesivo quadrado ou redondo",
+    ocasioes: ["Volta às aulas", "Início do ano letivo"],
+    personalizacao: "Nome, desenho, cor e adesivo (quadrado ou redondo)",
+    campo: true,
+    preco: null,
+    imagem: "img/tags-mochila.jpg",
+    instagram: null
+  },
   {
     id: "caneca-saude-floral",
     nome: "Caneca alça de coração",
