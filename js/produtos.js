@@ -48,7 +48,7 @@ const PRODUTOS = [
   {
     id: "kit-escolar-nome",
     nome: "Kit Escolar Personalizado",
-    categorias: ["volta-as-aulas"],
+    categorias: ["volta-as-aulas", "personalizados-3d"],
     resumo: "Réguas, tags, clipes e marcadores com o nome da criança.",
     descricao: "Um conjunto combinando para deixar todo o material identificado, na mesma cor e com o mesmo nome. Leve o kit completo ou escolha só as peças que quiser.",
     itens: "Réguas de 15 cm, tag de mochila com NFC, chaveiros, nomes para lápis, clipes e marcadores de matéria",
@@ -63,7 +63,7 @@ const PRODUTOS = [
   {
     id: "estojo-escolar-nome",
     nome: "Estojo Escolar com Nome",
-    categorias: ["volta-as-aulas"],
+    categorias: ["volta-as-aulas", "personalizados-3d"],
     resumo: "Estojo com nome em relevo, estrelas coloridas e puxador de estrela.",
     descricao: "Estojo com o nome da criança em destaque e estrelinhas em relevo. Fácil de reconhecer no meio do material da turma.",
     itens: "Estojo lilás e azul com o nome Mariana",
@@ -77,7 +77,7 @@ const PRODUTOS = [
   {
     id: "estojo-unicornio",
     nome: "Estojo Unicórnio",
-    categorias: ["volta-as-aulas"],
+    categorias: ["volta-as-aulas", "personalizados-3d"],
     resumo: "Estojo em formato de unicórnio, com gaveta que sai pela cauda.",
     descricao: "Puxe a cauda e a gaveta aparece, com espaço para lápis e canetas. Um estojo divertido que também enfeita a mesa de estudos.",
     itens: "Estojo unicórnio branco com crina e cauda pink; os outros objetos são decoração",
@@ -91,7 +91,7 @@ const PRODUTOS = [
   {
     id: "porta-canetas-nome",
     nome: "Porta-Canetas com Nome",
-    categorias: ["volta-as-aulas"],
+    categorias: ["volta-as-aulas", "personalizados-3d"],
     resumo: "Organizador de mesa com o nome em letras grandes.",
     descricao: "O nome vira a frente do porta-canetas, em letras grandes e em relevo. As divisórias separam canetas, tesoura e marca-textos.",
     itens: "Porta-canetas lilás com o nome Sophie; os materiais são decoração",
@@ -105,7 +105,7 @@ const PRODUTOS = [
   {
     id: "porta-canetas-flor",
     nome: "Porta-Canetas Flor",
-    categorias: ["volta-as-aulas"],
+    categorias: ["volta-as-aulas", "personalizados-3d"],
     resumo: "Organizador em formato de flor, com divisórias e espaço para clipes.",
     descricao: "Uma flor na frente e três divisórias atrás para lápis e canetas, com uma bandeja para clipes e miudezas.",
     itens: "Porta-canetas rosa com miolo amarelo; os materiais são decoração",
@@ -119,7 +119,7 @@ const PRODUTOS = [
   {
     id: "nome-para-lapis",
     nome: "Nome para Lápis",
-    categorias: ["volta-as-aulas"],
+    categorias: ["volta-as-aulas", "personalizados-3d"],
     resumo: "O nome da criança em relevo, para encaixar no lápis.",
     descricao: "Cada lápis com dono: o nome encaixa na ponta e ajuda a não perder nem trocar o material na sala.",
     itens: "Nomes em rosa, pink e azul encaixados em lápis",
@@ -133,7 +133,7 @@ const PRODUTOS = [
   {
     id: "tag-mochila-pronta",
     nome: "Tag Mochila Pronta",
-    categorias: ["volta-as-aulas"],
+    categorias: ["volta-as-aulas", "personalizados-3d"],
     resumo: "Checklist para a mochila: estojo, caderno, garrafa e lancheira.",
     descricao: "A criança confere cada item e desliza o botão quando já está na mochila. Ajuda a criar o hábito de arrumar o material sem esquecer nada.",
     itens: "Tag lilás com quatro botões deslizantes, presa na mochila",
@@ -147,7 +147,7 @@ const PRODUTOS = [
   {
     id: "tag-redonda-inicial",
     nome: "Tag Redonda com Inicial e Nome",
-    categorias: ["volta-as-aulas"],
+    categorias: ["volta-as-aulas", "personalizados-3d"],
     resumo: "Inicial grande ao fundo e o nome por cima, em relevo.",
     descricao: "Tag redonda com furo para pendurar na mochila, na lancheira ou na bolsa. A inicial e o nome aparecem em cores diferentes.",
     itens: "Quatro tags, nas cores azul, preta, verde e vermelha",
@@ -161,7 +161,7 @@ const PRODUTOS = [
   {
     id: "chaveiro-escolar-regua",
     nome: "Chaveiro Escolar com Nome",
-    categorias: ["volta-as-aulas"],
+    categorias: ["volta-as-aulas", "personalizados-3d"],
     resumo: "Nome em relevo com régua, caderno e lápis decorativos.",
     descricao: "O nome aparece entre uma régua, um caderninho e um potinho de lápis. Vem com corrente de bolinhas para prender na mochila ou no estojo.",
     itens: "Dois chaveiros com corrente dourada, um com fundo preto e outro com fundo branco",
@@ -175,7 +175,7 @@ const PRODUTOS = [
   {
     id: "chaveiro-nome",
     nome: "Chaveiro com Nome",
-    categorias: ["volta-as-aulas"],
+    categorias: ["volta-as-aulas", "personalizados-3d"],
     resumo: "Nome em letra cursiva e relevo, com argola.",
     descricao: "Simples e delicado, com o nome em letra cursiva. Vai bem na mochila, no estojo ou nas chaves.",
     itens: "Três chaveiros pink com letras brancas",
@@ -189,7 +189,7 @@ const PRODUTOS = [
   {
     id: "chaveiro-nome-simbolo",
     nome: "Chaveiro com Nome e Símbolo",
-    categorias: ["volta-as-aulas"],
+    categorias: ["volta-as-aulas", "personalizados-3d"],
     resumo: "Nome em relevo com coração ou borboleta no final.",
     descricao: "O nome em letra cursiva ganha um coração ou uma borboleta no final. Vai bem na mochila, no estojo ou nas chaves.",
     itens: "Três chaveiros pink, dois com coração e um com borboleta",
@@ -203,7 +203,7 @@ const PRODUTOS = [
   {
     id: "chaveiro-flexivel",
     nome: "Chaveiro Flexível com Nome",
-    categorias: ["volta-as-aulas"],
+    categorias: ["volta-as-aulas", "personalizados-3d"],
     resumo: "Cada letra em um bloquinho, em material flexível e diversas cores.",
     descricao: "As letras ficam em bloquinhos ligados um no outro, que se movimentam. Começa com um coração e termina com o nome completo.",
     itens: "Quatro chaveiros, nas cores pink, lilás, azul e bege, com argola dourada",
@@ -217,7 +217,7 @@ const PRODUTOS = [
   {
     id: "mini-album-chaveiro",
     nome: "Mini Álbum Chaveiro",
-    categorias: ["volta-as-aulas"],
+    categorias: ["volta-as-aulas", "personalizados-3d"],
     resumo: "Álbum em miniatura que abre em sanfona. Acompanha 6 fotos.",
     descricao: "Fechado, parece um livrinho com uma flor na capa. Aberto, revela seis fotos em sequência. As fotos são enviadas pelo WhatsApp.",
     itens: "Mini álbum roxo fechado e aberto, com corrente dourada",
