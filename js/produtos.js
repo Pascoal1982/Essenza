@@ -552,6 +552,20 @@ const PRODUTOS = [
     instagram: "https://www.instagram.com/p/Dg522cyH9Ak/"
   },
   {
+    id: "chaveiro-jesus-coracao",
+    nome: "Chaveiro de Jesus 3D",
+    categorias: ["fe", "personalizados-3d"],
+    resumo: "Chaveiro de Jesus segurando um coração, feito em impressora 3D.",
+    descricao: "Pequeno no tamanho, gigante no amor! Chaveiro de Jesus com um coração vermelho nas mãos, feito em impressão 3D. Vem embalado com um cartão de mensagem de fé, proteção e amor, pronto para presentear.",
+    itens: "Chaveiro de Jesus com coração e cartão de mensagem com tema de Natal",
+    ocasioes: ["Natal", "Lembrancinha", "Amigo secreto"],
+    personalizacao: "Acompanha cartão com mensagem",
+    campo: false,
+    preco: null,
+    imagem: "img/chaveiro-jesus-coracao.jpg",
+    instagram: null
+  },
+  {
     id: "kit-dra-cookies",
     nome: "Kit profissional da saúde",
     categorias: ["saude"],
