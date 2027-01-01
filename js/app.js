@@ -107,13 +107,16 @@ function criarDetalhes(produto) {
 function criarCard(produto) {
   const card = criar("article", "card");
 
-  const foto = criar("img", "card-foto");
-  foto.alt = produto.nome;
-  foto.loading = "lazy";
-  foto.width = 600;
-  foto.height = 600;
-  foto.addEventListener("error", () => { foto.src = "img/sem-foto.svg"; }, { once: true });
-  foto.src = produto.imagem;
+  // A foto aparece inteira; uma cópia desfocada preenche o espaço que sobra em volta.
+  const moldura = criar("div", "card-foto");
+  ["foto-fundo", "foto-inteira"].forEach((classe) => {
+    const foto = criar("img", classe);
+    foto.alt = classe === "foto-inteira" ? produto.nome : "";
+    foto.loading = "lazy";
+    foto.addEventListener("error", () => { foto.src = "img/sem-foto.svg"; }, { once: true });
+    foto.src = produto.imagem;
+    moldura.append(foto);
+  });
 
   const form = criar("form", "card-corpo");
   const preco = criar("p", "card-preco");
@@ -154,7 +157,7 @@ function criarCard(produto) {
     produto.campo ? rotulo : criar("p", "card-pronto", produto.personalizacao),
     botao
   );
-  card.append(foto, form);
+  card.append(moldura, form);
   return card;
 }
 

@@ -73,8 +73,11 @@ h1 { font-size: 1.75rem; color: var(--marrom); }
 main { max-width: var(--largura); margin: 0 auto; padding: 24px 16px 40px; scroll-margin-top: 66px; /* altura dos filtros fixos */ }
 main > h2 { font-size: 1.875rem; margin-bottom: 16px; }
 .grade { display: grid; gap: 14px; }
-.card { display: flex; background: var(--cartao); border: 1px solid var(--areia); border-radius: 14px; overflow: hidden; }
-.card-foto { flex: none; width: 42%; height: auto; max-height: 440px; /* não estica ao abrir os detalhes */ object-fit: cover; background: var(--areia); }
+.card { display: flex; flex-direction: column; background: var(--cartao); border: 1px solid var(--areia); border-radius: 14px; overflow: hidden; }
+.card-foto { position: relative; flex: none; aspect-ratio: 4 / 5; overflow: hidden; background: var(--areia); }
+.card-foto img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.foto-fundo { object-fit: cover; filter: blur(18px); transform: scale(1.15); /* esconde a borda clara do desfoque */ }
+.foto-inteira { object-fit: contain; }
 .card-corpo { flex: 1; min-width: 0; display: flex; flex-direction: column; padding: 14px; }
 .card .botao { padding: 0 8px; font-size: .9375rem; }
 .card h3 { font-size: 1.375rem; }
@@ -185,7 +188,8 @@ main > h2 { font-size: 1.875rem; margin-bottom: 16px; }
   h1 { font-size: 3rem; }
   .subtitulo { font-size: 1rem; }
   .selos { margin-top: 14px; }
-  .card-foto { width: 38%; }
+  .card { flex-direction: row; }
+  .card-foto { width: 42%; aspect-ratio: auto; min-height: 400px; max-height: 460px; /* não estica ao abrir os detalhes */ }
   .sacola { margin: auto; border-radius: 18px; }
 }
 
@@ -199,8 +203,12 @@ main > h2 { font-size: 1.875rem; margin-bottom: 16px; }
   .filtros-lista { flex-direction: column; gap: 4px; padding: 10px 20px; }
   .filtro { border-color: transparent; border-radius: 8px; background: none; text-align: left; }
   main { grid-area: 1 / 2 / 3 / 3; width: 100%; padding-top: 28px; scroll-margin-top: 0; }
-  .grade { grid-template-columns: 1fr 1fr; }
-  .card-foto { width: 42%; }
   .rodape { grid-column: 1 / -1; }
   .barra-conteudo { padding-inline: 20px 16px; }
+}
+
+/* Duas colunas só quando cabem foto e texto lado a lado sem apertar */
+@media (min-width: 1200px) {
+  .grade { grid-template-columns: 1fr 1fr; }
+  .card-foto { width: 50%; min-height: 340px; }
 }
