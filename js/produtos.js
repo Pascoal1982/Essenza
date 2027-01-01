@@ -258,20 +258,6 @@ const PRODUTOS = [
     instagram: null
   },
   {
-    id: "etiquetas-papel-kit-2",
-    nome: "Etiquetas em Papel Fotográfico: Kit 2",
-    categorias: ["volta-as-aulas"],
-    resumo: "90 etiquetas em papel fotográfico adesivo.",
-    descricao: "Para cadernos, livros e pastas. O Kit 2 traz 16 etiquetas de 8x3 cm, 32 de 5x3 cm e 42 de 5x2 cm.",
-    itens: "Tabela com os kits 1 e 2",
-    ocasioes: ["Volta às aulas"],
-    personalizacao: "Nome, escola, série e tema",
-    campo: true,
-    preco: 30.00,
-    imagem: "img/etiquetas-papel-fotografico.jpg",
-    instagram: null
-  },
-  {
     id: "caneca-saude-floral",
     nome: "Caneca alça de coração",
     categorias: ["saude", "mulheres"],
