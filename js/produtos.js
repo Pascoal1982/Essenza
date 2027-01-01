@@ -21,7 +21,7 @@ const CATEGORIAS = [
   { id: "padrinhos", nome: "Padrinhos" },
   { id: "amor", nome: "Amor" },
   { id: "mulheres", nome: "Para ela" },
-  { id: "familia", nome: "Família e avós" },
+  { id: "familia", nome: "Família" },
   { id: "fe", nome: "Fé" },
   { id: "cafe", nome: "Hora do café" },
   { id: "pascoa", nome: "Páscoa" }
