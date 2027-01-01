@@ -282,7 +282,7 @@ const PRODUTOS = [
   },
   {
     id: "torre-canecas",
-    nome: "Torre de canecas",
+    nome: "Torre de Xícaras",
     categorias: ["cafe"],
     resumo: "Quatro canecas empilháveis com frases de café.",
     descricao: "Quatro canecas que se encaixam e quatro frases para começar bem o dia: gratidão, amor, bom dia e felicidade.",
