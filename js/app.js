@@ -33,10 +33,10 @@ function salvarSacola() {
   }
 }
 
-function adicionar(id, personalizacao) {
-  const igual = sacola.find((i) => i.id === id && i.personalizacao === personalizacao);
+function adicionar(id, opcao, personalizacao) {
+  const igual = sacola.find((i) => i.id === id && (i.opcao || "") === opcao && i.personalizacao === personalizacao);
   if (igual) igual.quantidade += 1;
-  else sacola.push({ id, personalizacao, quantidade: 1 });
+  else sacola.push({ id, opcao, personalizacao, quantidade: 1 });
   atualizarSacola();
 }
 
@@ -67,6 +67,7 @@ function montarMensagem() {
   sacola.forEach((item, n) => {
     linhas.push(`*${n + 1}. ${produtoPorId.get(item.id).nome}*`);
     linhas.push(`Quantidade: ${item.quantidade}`);
+    if (item.opcao) linhas.push(`Opção: ${item.opcao}`);
     if (item.personalizacao) linhas.push(`Personalização: ${item.personalizacao}`);
     linhas.push(`Subtotal: ${textoSubtotal(item)}`, "");
   });
@@ -110,6 +111,10 @@ function textoPreco(produto) {
     : ["A partir de ", criar("strong", "", real(produto.preco))];
 }
 
+function preencherOpcoes(seletor, produto) {
+  seletor.replaceChildren(...(produto.opcoes || []).map((opcao) => criar("option", "", opcao)));
+}
+
 function criarCard(produto) {
   const card = criar("article", "card");
 
@@ -135,6 +140,12 @@ function criarCard(produto) {
   const preco = criar("p", "card-preco");
   preco.append(...textoPreco(produto));
 
+  const rotuloOpcao = criar("label", "campo", "Escolha uma opção");
+  const seletor = criar("select");
+  preencherOpcoes(seletor, produto);
+  rotuloOpcao.append(seletor);
+  rotuloOpcao.hidden = !produto.opcoes;
+
   const rotulo = criar("label", "campo", "Personalização (opcional)");
   rotulo.append(criar("span", "campo-dica", produto.personalizacao));
   const campo = criar("input");
@@ -150,7 +161,7 @@ function criarCard(produto) {
   let espera;
   form.addEventListener("submit", (evento) => {
     evento.preventDefault();
-    adicionar(produto.id, campo.value.trim());
+    adicionar(produto.id, seletor.value, campo.value.trim());
     campo.value = "";
     botao.textContent = "Adicionado";
     el("anuncio").textContent = `${produto.nome} adicionado à sacola.`;
@@ -166,6 +177,7 @@ function criarCard(produto) {
     criar("p", "card-descricao", produto.resumo),
     criarDetalhes(produto),
     preco,
+    rotuloOpcao,
     produto.campo ? rotulo : criar("p", "card-pronto", produto.personalizacao),
     botao
   );
@@ -208,6 +220,7 @@ function criarItemSacola(item) {
 
   const dados = criar("div", "item-dados");
   dados.append(criar("p", "item-nome", produto.nome));
+  if (item.opcao) dados.append(criar("p", "item-personalizacao", `Opção: ${item.opcao}`));
   if (item.personalizacao) {
     dados.append(criar("p", "item-personalizacao", `Personalização: ${item.personalizacao}`));
   }
@@ -264,6 +277,9 @@ function abrirAmpliada(produto, form) {
   el("ampliada-nome").textContent = produto.nome;
   el("ampliada-preco").replaceChildren(...textoPreco(produto));
   el("ampliada-dica").textContent = produto.personalizacao;
+  preencherOpcoes(el("ampliada-opcao"), produto);
+  el("ampliada-opcoes").hidden = !produto.opcoes;
+  el("ampliada-opcao").value = form.querySelector("select").value;
   el("ampliada-campo").hidden = !produto.campo;
   el("ampliada-texto").value = produto.campo ? form.querySelector("input").value : "";
   aproximar(false);
@@ -289,6 +305,9 @@ el("ampliada-zoom").addEventListener("click", (evento) => {
   // Pelo teclado o clique não tem posição (detail 0): aproxima no centro.
   if (evento.detail === 0) aproximar(ligar);
   else aproximar(ligar, (evento.clientX - caixa.left) / caixa.width, (evento.clientY - caixa.top) / caixa.height);
+});
+el("ampliada-opcao").addEventListener("change", () => {
+  formAmpliado.querySelector("select").value = el("ampliada-opcao").value;
 });
 el("ampliada-texto").addEventListener("input", () => {
   formAmpliado.querySelector("input").value = el("ampliada-texto").value;

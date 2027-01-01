@@ -25,9 +25,10 @@ Textos do site, comentários, identificadores e mensagens de commit são em port
 
 - `preco: null` significa "sob consulta": o item fica fora da soma e aparece como "A consultar" na sacola e no pedido. Nunca invente preços.
 - `campo: false` esconde o campo de personalização e mostra só o texto de `personalizacao`.
+- `opcoes` é opcional: cria um seletor no card e na foto ampliada, e a escolha vai para a sacola e para o pedido. As opções não mudam o preço.
 - `categorias` é uma lista e usa os `id` de `CATEGORIAS`. "Todos" é criado no `app.js`, não entra na lista.
 - O `id` do produto fica salvo na sacola do cliente (`localStorage`, chave `essenza-sacola`). Mudar um `id` remove o item das sacolas já montadas.
-- O mesmo produto com personalizações diferentes vira linhas separadas na sacola.
+- O mesmo produto com opções ou personalizações diferentes vira linhas separadas na sacola.
 
 ## Cuidados ao editar
 

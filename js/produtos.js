@@ -10,6 +10,7 @@
   ocasioes        sugestões de quando presentear
   personalizacao  o que dá para personalizar
   campo           true mostra o campo de personalização; false só mostra o texto
+  opcoes          (se houver) escolhas do cliente, ex.: ["Kit completo", "Por peças"]
   preco           número com PONTO nos centavos, sem "R$" (ex.: 49.90),
                   ou null para mostrar "Preço sob consulta"
   imagem          caminho da foto
@@ -49,10 +50,11 @@ const PRODUTOS = [
     nome: "Kit Escolar Personalizado",
     categorias: ["volta-as-aulas"],
     resumo: "Réguas, tags, clipes e marcadores com o nome da criança.",
-    descricao: "Um conjunto combinando para deixar todo o material identificado, na mesma cor e com o mesmo nome. Diga no pedido quais peças você quer.",
+    descricao: "Um conjunto combinando para deixar todo o material identificado, na mesma cor e com o mesmo nome. Leve o kit completo ou escolha só as peças que quiser.",
     itens: "Réguas de 15 cm, tag de mochila com NFC, chaveiros, nomes para lápis, clipes e marcadores de matéria",
     ocasioes: ["Volta às aulas", "Presente para estudantes"],
-    personalizacao: "Nome, cor e peças desejadas",
+    opcoes: ["Kit completo", "Por peças"],
+    personalizacao: "Nome e cor. Se for por peças, diga quais você quer",
     campo: true,
     preco: null,
     imagem: "img/kit-escolar-nome.jpg",
