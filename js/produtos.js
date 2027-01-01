@@ -561,7 +561,7 @@ const PRODUTOS = [
     ocasioes: ["Natal", "Lembrancinha", "Amigo secreto"],
     personalizacao: "Acompanha cartão com mensagem",
     campo: false,
-    preco: null,
+    preco: 12.90,
     imagem: "img/chaveiro-jesus-coracao.jpg",
     instagram: null
   },
