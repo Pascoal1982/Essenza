@@ -84,6 +84,8 @@ main > h2 { font-size: 1.875rem; margin-bottom: 16px; }
 .card-ampliar { position: absolute; right: 8px; bottom: 8px; padding: 3px 10px; border-radius: 99px; background: rgb(255 255 255 / .92); font-size: .75rem; font-weight: 600; color: var(--texto); }
 .card-foto:disabled .card-ampliar { display: none; }
 .card-corpo { flex: 1; min-width: 0; display: flex; flex-direction: column; padding: 14px; }
+.card-corpo > .card-preco { margin-bottom: 12px; }
+.card-corpo > .campo, .card-corpo > .card-pronto { margin-top: 0; }
 .card .botao { padding: 0 8px; font-size: .9375rem; }
 .card h3 { font-size: 1.375rem; }
 .card-descricao { margin: 6px 0 4px; font-size: .9375rem; color: var(--texto-suave); }

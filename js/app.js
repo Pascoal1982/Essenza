@@ -122,7 +122,7 @@ function criarCard(produto) {
   const moldura = criar("button", "card-foto");
   moldura.type = "button";
   moldura.setAttribute("aria-label", `Ampliar foto: ${produto.nome}`);
-  moldura.addEventListener("click", () => abrirAmpliada(produto, form));
+  moldura.addEventListener("click", () => abrirAmpliada(produto, seletor, incluir));
   ["foto-fundo", "foto-inteira"].forEach((classe) => {
     const foto = criar("img", classe);
     foto.alt = classe === "foto-inteira" ? produto.nome : "";
@@ -146,23 +146,12 @@ function criarCard(produto) {
   rotuloOpcao.append(seletor);
   rotuloOpcao.hidden = !produto.opcoes;
 
-  const rotulo = criar("label", "campo", "Personalização (opcional)");
-  rotulo.append(criar("span", "campo-dica", produto.personalizacao));
-  const campo = criar("input");
-  campo.type = "text";
-  campo.maxLength = 120;
-  campo.placeholder = "Escreva aqui";
-  campo.autocomplete = "off";
-  rotulo.append(campo);
-
   const botao = criar("button", "botao botao-largo", "Adicionar à sacola");
   botao.type = "submit";
 
   let espera;
-  form.addEventListener("submit", (evento) => {
-    evento.preventDefault();
-    adicionar(produto.id, seletor.value, campo.value.trim());
-    campo.value = "";
+  const incluir = (personalizacao) => {
+    adicionar(produto.id, seletor.value, personalizacao);
     botao.textContent = "Adicionado";
     el("anuncio").textContent = `${produto.nome} adicionado à sacola.`;
     clearTimeout(espera);
@@ -170,6 +159,10 @@ function criarCard(produto) {
       botao.textContent = "Adicionar à sacola";
       el("anuncio").textContent = "";
     }, 1600);
+  };
+  form.addEventListener("submit", (evento) => {
+    evento.preventDefault();
+    incluir("");
   });
 
   form.append(
@@ -178,14 +171,14 @@ function criarCard(produto) {
     criarDetalhes(produto),
     preco,
     rotuloOpcao,
-    produto.campo ? rotulo : criar("p", "card-pronto", produto.personalizacao),
     botao
   );
+  if (!produto.campo) botao.before(criar("p", "card-pronto", produto.personalizacao));
   card.append(moldura, form);
   return card;
 }
 
-// Os cards são criados uma vez e só escondidos no filtro, para não apagar o que o cliente digitou.
+// Os cards são criados uma vez e só escondidos no filtro, para não perder a opção escolhida pelo cliente.
 const cards = PRODUTOS.map((produto) => ({ produto, no: criarCard(produto) }));
 
 function filtrar(categoria) {
@@ -268,10 +261,13 @@ function atualizarLink() {
 
 /* ---------- Foto ampliada ---------- */
 
-let formAmpliado = null; // formulário do card cuja foto está aberta
+// Do card cuja foto está aberta: o seletor de opção e a função que adiciona à sacola.
+let seletorAmpliado = null;
+let incluirAmpliado = null;
 
-function abrirAmpliada(produto, form) {
-  formAmpliado = form;
+function abrirAmpliada(produto, seletor, incluir) {
+  seletorAmpliado = seletor;
+  incluirAmpliado = incluir;
   el("ampliada-img").src = produto.imagem;
   el("ampliada-img").alt = produto.nome;
   el("ampliada-nome").textContent = produto.nome;
@@ -279,9 +275,9 @@ function abrirAmpliada(produto, form) {
   el("ampliada-dica").textContent = produto.personalizacao;
   preencherOpcoes(el("ampliada-opcao"), produto);
   el("ampliada-opcoes").hidden = !produto.opcoes;
-  el("ampliada-opcao").value = form.querySelector("select").value;
+  el("ampliada-opcao").value = seletor.value;
   el("ampliada-campo").hidden = !produto.campo;
-  el("ampliada-texto").value = produto.campo ? form.querySelector("input").value : "";
+  el("ampliada-texto").value = "";
   aproximar(false);
   el("ampliada").showModal();
   // Entrada extra no histórico: o botão voltar do celular fecha a foto em vez de sair do site.
@@ -307,13 +303,10 @@ el("ampliada-zoom").addEventListener("click", (evento) => {
   else aproximar(ligar, (evento.clientX - caixa.left) / caixa.width, (evento.clientY - caixa.top) / caixa.height);
 });
 el("ampliada-opcao").addEventListener("change", () => {
-  formAmpliado.querySelector("select").value = el("ampliada-opcao").value;
-});
-el("ampliada-texto").addEventListener("input", () => {
-  formAmpliado.querySelector("input").value = el("ampliada-texto").value;
+  seletorAmpliado.value = el("ampliada-opcao").value;
 });
 el("ampliada-adicionar").addEventListener("click", () => {
-  formAmpliado.requestSubmit();
+  incluirAmpliado(el("ampliada-texto").value.trim());
   el("ampliada").close();
 });
 el("fechar-ampliada").addEventListener("click", () => el("ampliada").close());

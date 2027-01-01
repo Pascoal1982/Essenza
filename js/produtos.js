@@ -9,7 +9,8 @@
   itens           o que aparece na foto
   ocasioes        sugestões de quando presentear
   personalizacao  o que dá para personalizar
-  campo           true mostra o campo de personalização; false só mostra o texto
+  campo           true mostra o campo de personalização na foto ampliada;
+                  false só mostra o texto de personalizacao no card
   opcoes          (se houver) escolhas do cliente, ex.: ["Kit completo", "Por peças"]
   preco           número com PONTO nos centavos, sem "R$" (ex.: 49.90),
                   ou null para mostrar "Preço sob consulta"

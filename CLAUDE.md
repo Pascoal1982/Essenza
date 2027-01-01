@@ -24,7 +24,7 @@ Textos do site, comentários, identificadores e mensagens de commit são em port
 ## Regras do catálogo
 
 - `preco: null` significa "sob consulta": o item fica fora da soma e aparece como "A consultar" na sacola e no pedido. Nunca invente preços.
-- `campo: false` esconde o campo de personalização e mostra só o texto de `personalizacao`.
+- `campo: false` esconde o campo de personalização da foto ampliada e mostra o texto de `personalizacao` no card.
 - `opcoes` é opcional: cria um seletor no card e na foto ampliada, e a escolha vai para a sacola e para o pedido. As opções não mudam o preço.
 - `categorias` é uma lista e usa os `id` de `CATEGORIAS`. "Todos" é criado no `app.js`, não entra na lista.
 - O `id` do produto fica salvo na sacola do cliente (`localStorage`, chave `essenza-sacola`). Mudar um `id` remove o item das sacolas já montadas.
@@ -32,9 +32,9 @@ Textos do site, comentários, identificadores e mensagens de commit são em port
 
 ## Cuidados ao editar
 
-- Foto ampliada (`#ampliada`): usa o formulário do próprio card para adicionar à sacola e mantém os dois campos de texto iguais. Ela cria uma entrada no histórico para o botão voltar do celular fechar a janela.
+- Foto ampliada (`#ampliada`): é o único lugar com o campo de personalização; os cards não têm campo de texto, a pedido da loja. Ela cria uma entrada no histórico para o botão voltar do celular fechar a janela.
 - Texto digitado pelo cliente entra na página só por `textContent`, nunca por `innerHTML`.
-- Os cards são criados uma vez e escondidos no filtro, para não apagar o que o cliente digitou. Não recrie a grade ao filtrar.
+- Os cards são criados uma vez e escondidos no filtro, para não perder a opção escolhida. Não recrie a grade ao filtrar.
 - Layout: no celular, foto em cima do texto; a partir de 720px, foto à esquerda. A partir de 1000px o cabeçalho e as categorias vão para a lateral.
 - A foto aparece inteira (`.foto-inteira`, `contain`) sobre uma cópia desfocada (`.foto-fundo`). Não volte a cortar a foto: o produto precisa aparecer por completo. Use arquivos com menos de 200 KB. Se a foto falhar, aparece `img/sem-foto.svg`.
 - Maiúsculas e minúsculas nos caminhos fazem diferença no GitHub Pages, mas não no Windows.
