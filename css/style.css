@@ -214,5 +214,6 @@ main > h2 { font-size: 1.875rem; margin-bottom: 16px; }
 /* Duas colunas só quando cabem foto e texto lado a lado sem apertar */
 @media (min-width: 1200px) {
   .grade { grid-template-columns: 1fr 1fr; }
+  .grade:has(details[open]) { align-items: start; } /* o card vizinho não estica junto */
   .card-foto { width: 50%; min-height: 340px; }
 }
