@@ -108,15 +108,24 @@ function criarCard(produto) {
   const card = criar("article", "card");
 
   // A foto aparece inteira; uma cópia desfocada preenche o espaço que sobra em volta.
-  const moldura = criar("div", "card-foto");
+  // Clicar nela abre a imagem em outra aba.
+  const moldura = criar("a", "card-foto");
+  moldura.href = produto.imagem;
+  moldura.target = "_blank";
+  moldura.rel = "noopener";
+  moldura.setAttribute("aria-label", `Ampliar foto: ${produto.nome} (abre em nova aba)`);
   ["foto-fundo", "foto-inteira"].forEach((classe) => {
     const foto = criar("img", classe);
     foto.alt = classe === "foto-inteira" ? produto.nome : "";
     foto.loading = "lazy";
-    foto.addEventListener("error", () => { foto.src = "img/sem-foto.svg"; }, { once: true });
+    foto.addEventListener("error", () => {
+      foto.src = "img/sem-foto.svg";
+      moldura.removeAttribute("href"); // sem foto, não há o que ampliar
+    }, { once: true });
     foto.src = produto.imagem;
     moldura.append(foto);
   });
+  moldura.append(criar("span", "card-ampliar", "Ampliar"));
 
   const form = criar("form", "card-corpo");
   const preco = criar("p", "card-preco");
