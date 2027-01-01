@@ -34,7 +34,7 @@ const PRODUTOS = [
     id: "tags-mochila",
     nome: "Tag de Identificação Escolar 3D (Mochila e Lancheira)",
     categorias: ["volta-as-aulas", "personalizados-3d"],
-    resumo: "Tag em formato de mochilinha com nome e desenho.",
+    resumo: "Tag 3D leve e resistente com nome personalizado. Opção com tag NFC para abrir o WhatsApp dos pais ao encostar o celular em caso de perda!",
     descricao: "Leve e resistente, ideal para a escola. A tag tem formato de mochila e leva um adesivo com o nome e o desenho da criança, quadrado ou redondo.",
     itens: "Tags rosa, amarelas e roxas, com adesivo quadrado ou redondo",
     ocasioes: ["Volta às aulas", "Início do ano letivo"],
