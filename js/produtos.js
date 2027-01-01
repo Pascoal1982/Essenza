@@ -32,8 +32,8 @@ const CATEGORIAS = [
 const PRODUTOS = [
   {
     id: "tags-mochila",
-    nome: "Tags de Identificação para Mochila",
-    categorias: ["volta-as-aulas"],
+    nome: "Tag de Identificação Escolar 3D (Mochila e Lancheira)",
+    categorias: ["volta-as-aulas", "personalizados-3d"],
     resumo: "Tag em formato de mochilinha com nome e desenho.",
     descricao: "Leve e resistente, ideal para a escola. A tag tem formato de mochila e leva um adesivo com o nome e o desenho da criança, quadrado ou redondo.",
     itens: "Tags rosa, amarelas e roxas, com adesivo quadrado ou redondo",
